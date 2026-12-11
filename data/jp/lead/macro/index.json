@@ -1,0 +1,5105 @@
+{
+ "updated": "2026-11-16",
+ "alias": {
+  "jf_dining": {
+   "file": "jf_dining.json",
+   "key": "total",
+   "yoy": false
+  },
+  "jnto_inbound": {
+   "file": "jnto_inbound.json",
+   "key": "total",
+   "yoy": true
+  },
+  "meti_retail": {
+   "file": "meti_retail.json",
+   "key": "total",
+   "yoy": true
+  },
+  "meti_service": {
+   "file": "meti_service.json",
+   "key": "mic_info",
+   "yoy": false
+  },
+  "mhlw_job_openings": {
+   "file": "mhlw_job_openings.json",
+   "key": "ratio_sa",
+   "yoy": false
+  },
+  "miki_office_vacancy": {
+   "file": "miki_office_vacancy.json",
+   "key": "vacancy",
+   "yoy": false
+  },
+  "mlit_construction_orders": {
+   "file": "mlit_construction_orders.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mlit_hotel_stats": {
+   "file": "mlit_hotel_stats.json",
+   "key": "guests",
+   "yoy": false
+  },
+  "mlit_housing_starts": {
+   "file": "mlit_housing_starts.json",
+   "key": "total",
+   "yoy": true
+  },
+  "mlit_starts_nonres": {
+   "file": "mlit_starts_nonres.json",
+   "key": "total",
+   "yoy": true
+  },
+  "cao_machinery_orders#overseas_sa": {
+   "file": "cao_machinery_orders.json",
+   "key": "overseas_sa",
+   "yoy": false
+  },
+  "cao_machinery_orders#mfg_sa": {
+   "file": "cao_machinery_orders.json",
+   "key": "mfg_sa",
+   "yoy": false
+  },
+  "cao_machinery_orders": {
+   "file": "cao_machinery_orders.json",
+   "key": "overseas_sa",
+   "yoy": false
+  },
+  "jf_dining#total": {
+   "file": "jf_dining.json",
+   "key": "total",
+   "yoy": false
+  },
+  "jf_dining#ff": {
+   "file": "jf_dining.json",
+   "key": "ff",
+   "yoy": false
+  },
+  "jf_dining#fr": {
+   "file": "jf_dining.json",
+   "key": "fr",
+   "yoy": false
+  },
+  "jf_dining#pub": {
+   "file": "jf_dining.json",
+   "key": "pub",
+   "yoy": false
+  },
+  "jf_dining#dinner": {
+   "file": "jf_dining.json",
+   "key": "dinner",
+   "yoy": false
+  },
+  "jf_dining#cafe": {
+   "file": "jf_dining.json",
+   "key": "cafe",
+   "yoy": false
+  },
+  "jf_dining#other": {
+   "file": "jf_dining.json",
+   "key": "other",
+   "yoy": false
+  },
+  "jnto_inbound#total": {
+   "file": "jnto_inbound.json",
+   "key": "total",
+   "yoy": true
+  },
+  "meti_retail#total": {
+   "file": "meti_retail.json",
+   "key": "total",
+   "yoy": true
+  },
+  "meti_retail#super": {
+   "file": "meti_retail.json",
+   "key": "super",
+   "yoy": true
+  },
+  "meti_retail#drug": {
+   "file": "meti_retail.json",
+   "key": "drug",
+   "yoy": true
+  },
+  "meti_retail#homecenter": {
+   "file": "meti_retail.json",
+   "key": "homecenter",
+   "yoy": true
+  },
+  "meti_retail#cvs": {
+   "file": "meti_retail.json",
+   "key": "cvs",
+   "yoy": true
+  },
+  "meti_retail#dept": {
+   "file": "meti_retail.json",
+   "key": "dept",
+   "yoy": true
+  },
+  "meti_retail#apparel": {
+   "file": "meti_retail.json",
+   "key": "apparel",
+   "yoy": true
+  },
+  "meti_service#software": {
+   "file": "meti_service.json",
+   "key": "software",
+   "yoy": false
+  },
+  "meti_service#info_processing": {
+   "file": "meti_service.json",
+   "key": "info_processing",
+   "yoy": false
+  },
+  "meti_service#info_total": {
+   "file": "meti_service.json",
+   "key": "info_total",
+   "yoy": false
+  },
+  "meti_service#ad": {
+   "file": "meti_service.json",
+   "key": "ad",
+   "yoy": false
+  },
+  "meti_service#ad_internet": {
+   "file": "meti_service.json",
+   "key": "ad_internet",
+   "yoy": false
+  },
+  "meti_service#mic_info": {
+   "file": "meti_service.json",
+   "key": "mic_info",
+   "yoy": false
+  },
+  "meti_service#mic_internet": {
+   "file": "meti_service.json",
+   "key": "mic_internet",
+   "yoy": false
+  },
+  "meti_service#mic_ad": {
+   "file": "meti_service.json",
+   "key": "mic_ad",
+   "yoy": false
+  },
+  "mhlw_job_openings#ratio_sa": {
+   "file": "mhlw_job_openings.json",
+   "key": "ratio_sa",
+   "yoy": false
+  },
+  "mhlw_job_openings#new_openings": {
+   "file": "mhlw_job_openings.json",
+   "key": "new_openings",
+   "yoy": false
+  },
+  "mhlw_job_openings#new_openings_sa": {
+   "file": "mhlw_job_openings.json",
+   "key": "new_openings_sa",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#total": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#general": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "general",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#soba_udon": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "soba_udon",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#ramen": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "ramen",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#sushi": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "sushi",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#washoku": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "washoku",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#yoshoku": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "yoshoku",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#yakiniku": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "yakiniku",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#hamburger": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "hamburger",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#cafe": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "cafe",
+   "yoy": false
+  },
+  "mic_kakei_eating_out#drinking": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "drinking",
+   "yoy": false
+  },
+  "mic_kakei_eating_out": {
+   "file": "mic_kakei_eating_out.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mic_kakei_items#wafuku": {
+   "file": "mic_kakei_items.json",
+   "key": "wafuku",
+   "yoy": false
+  },
+  "mic_kakei_items#footwear": {
+   "file": "mic_kakei_items.json",
+   "key": "footwear",
+   "yoy": false
+  },
+  "mic_kakei_items#glasses": {
+   "file": "mic_kakei_items.json",
+   "key": "glasses",
+   "yoy": false
+  },
+  "mic_kakei_items#sports": {
+   "file": "mic_kakei_items.json",
+   "key": "sports",
+   "yoy": false
+  },
+  "mic_kakei_items#beauty_goods": {
+   "file": "mic_kakei_items.json",
+   "key": "beauty_goods",
+   "yoy": false
+  },
+  "mic_kakei_items": {
+   "file": "mic_kakei_items.json",
+   "key": "wafuku",
+   "yoy": false
+  },
+  "mic_net_shopping#total": {
+   "file": "mic_net_shopping.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mic_net_shopping#demae": {
+   "file": "mic_net_shopping.json",
+   "key": "demae",
+   "yoy": false
+  },
+  "mic_net_shopping#appliance": {
+   "file": "mic_net_shopping.json",
+   "key": "appliance",
+   "yoy": false
+  },
+  "mic_net_shopping#furniture": {
+   "file": "mic_net_shopping.json",
+   "key": "furniture",
+   "yoy": false
+  },
+  "mic_net_shopping#books": {
+   "file": "mic_net_shopping.json",
+   "key": "books",
+   "yoy": false
+  },
+  "mic_net_shopping": {
+   "file": "mic_net_shopping.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mic_service_dining#restaurants": {
+   "file": "mic_service_dining.json",
+   "key": "restaurants",
+   "yoy": false
+  },
+  "mic_service_dining#takeout": {
+   "file": "mic_service_dining.json",
+   "key": "takeout",
+   "yoy": false
+  },
+  "mic_service_dining": {
+   "file": "mic_service_dining.json",
+   "key": "restaurants",
+   "yoy": false
+  },
+  "miki_office_vacancy#vacancy": {
+   "file": "miki_office_vacancy.json",
+   "key": "vacancy",
+   "yoy": false
+  },
+  "miki_office_vacancy#rent": {
+   "file": "miki_office_vacancy.json",
+   "key": "rent",
+   "yoy": false
+  },
+  "mlit_construction_orders#total": {
+   "file": "mlit_construction_orders.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mlit_construction_orders#public": {
+   "file": "mlit_construction_orders.json",
+   "key": "public",
+   "yoy": false
+  },
+  "mlit_construction_orders#private": {
+   "file": "mlit_construction_orders.json",
+   "key": "private",
+   "yoy": false
+  },
+  "mlit_hotel_stats#guests": {
+   "file": "mlit_hotel_stats.json",
+   "key": "guests",
+   "yoy": false
+  },
+  "mlit_hotel_stats#occupancy": {
+   "file": "mlit_hotel_stats.json",
+   "key": "occupancy",
+   "yoy": false
+  },
+  "mlit_housing_starts#total": {
+   "file": "mlit_housing_starts.json",
+   "key": "total",
+   "yoy": true
+  },
+  "mlit_housing_starts#owner": {
+   "file": "mlit_housing_starts.json",
+   "key": "owner",
+   "yoy": true
+  },
+  "mlit_housing_starts#bunjo": {
+   "file": "mlit_housing_starts.json",
+   "key": "bunjo",
+   "yoy": true
+  },
+  "mlit_housing_starts_bunjo_type#mansion": {
+   "file": "mlit_housing_starts_bunjo_type.json",
+   "key": "mansion",
+   "yoy": false
+  },
+  "mlit_housing_starts_bunjo_type#detached": {
+   "file": "mlit_housing_starts_bunjo_type.json",
+   "key": "detached",
+   "yoy": false
+  },
+  "mlit_housing_starts_bunjo_type": {
+   "file": "mlit_housing_starts_bunjo_type.json",
+   "key": "mansion",
+   "yoy": false
+  },
+  "mlit_public_civil_output#public_civil": {
+   "file": "mlit_public_civil_output.json",
+   "key": "public_civil",
+   "yoy": false
+  },
+  "mlit_public_civil_output": {
+   "file": "mlit_public_civil_output.json",
+   "key": "public_civil",
+   "yoy": false
+  },
+  "mlit_starts_nonres#total": {
+   "file": "mlit_starts_nonres.json",
+   "key": "total",
+   "yoy": true
+  },
+  "mlit_starts_nonres_use#office": {
+   "file": "mlit_starts_nonres_use.json",
+   "key": "office",
+   "yoy": false
+  },
+  "mlit_starts_nonres_use#store": {
+   "file": "mlit_starts_nonres_use.json",
+   "key": "store",
+   "yoy": false
+  },
+  "mlit_starts_nonres_use#factory": {
+   "file": "mlit_starts_nonres_use.json",
+   "key": "factory",
+   "yoy": false
+  },
+  "mlit_starts_nonres_use": {
+   "file": "mlit_starts_nonres_use.json",
+   "key": "office",
+   "yoy": false
+  },
+  "moj_land_sales_registrations#land_sales": {
+   "file": "moj_land_sales_registrations.json",
+   "key": "land_sales",
+   "yoy": false
+  },
+  "moj_land_sales_registrations": {
+   "file": "moj_land_sales_registrations.json",
+   "key": "land_sales",
+   "yoy": false
+  },
+  "fk_condo_market#shuto_units": {
+   "file": "fk_condo_market.json",
+   "key": "shuto_units",
+   "yoy": false
+  },
+  "fk_condo_market#kinki_units": {
+   "file": "fk_condo_market.json",
+   "key": "kinki_units",
+   "yoy": false
+  },
+  "fk_condo_market#shuto_rate": {
+   "file": "fk_condo_market.json",
+   "key": "shuto_rate",
+   "yoy": false
+  },
+  "fk_condo_market#kinki_rate": {
+   "file": "fk_condo_market.json",
+   "key": "kinki_rate",
+   "yoy": false
+  },
+  "fk_condo_market": {
+   "file": "fk_condo_market.json",
+   "key": "shuto_units",
+   "yoy": false
+  },
+  "meti_iip#total": {
+   "file": "meti_iip.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_iip": {
+   "file": "meti_iip.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mhlw_vital_prelim#marriages": {
+   "file": "mhlw_vital_prelim.json",
+   "key": "marriages",
+   "yoy": false
+  },
+  "mhlw_vital_prelim#births": {
+   "file": "mhlw_vital_prelim.json",
+   "key": "births",
+   "yoy": false
+  },
+  "mhlw_vital_prelim#deaths": {
+   "file": "mhlw_vital_prelim.json",
+   "key": "deaths",
+   "yoy": false
+  },
+  "mhlw_vital_prelim": {
+   "file": "mhlw_vital_prelim.json",
+   "key": "marriages",
+   "yoy": false
+  },
+  "mic_kakei_leisure#lodging": {
+   "file": "mic_kakei_leisure.json",
+   "key": "lodging",
+   "yoy": false
+  },
+  "mic_kakei_leisure#movie_theater": {
+   "file": "mic_kakei_leisure.json",
+   "key": "movie_theater",
+   "yoy": false
+  },
+  "mic_kakei_leisure#amusement_park": {
+   "file": "mic_kakei_leisure.json",
+   "key": "amusement_park",
+   "yoy": false
+  },
+  "mic_kakei_leisure": {
+   "file": "mic_kakei_leisure.json",
+   "key": "lodging",
+   "yoy": false
+  },
+  "mlit_hotel_type_pref#occ_business": {
+   "file": "mlit_hotel_type_pref.json",
+   "key": "occ_business",
+   "yoy": false
+  },
+  "mlit_hotel_type_pref#occ_resort": {
+   "file": "mlit_hotel_type_pref.json",
+   "key": "occ_resort",
+   "yoy": false
+  },
+  "mlit_hotel_type_pref#guests_kumamoto": {
+   "file": "mlit_hotel_type_pref.json",
+   "key": "guests_kumamoto",
+   "yoy": false
+  },
+  "mlit_hotel_type_pref": {
+   "file": "mlit_hotel_type_pref.json",
+   "key": "occ_business",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail#mfg": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "mfg",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail#nonmfg": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "nonmfg",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail#utility": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "utility",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail#transport": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "transport",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail#telecom": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "telecom",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail#kanto": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "kanto",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail#hokuriku": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "hokuriku",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail#kinki": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "kinki",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail#chugoku": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "chugoku",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail#kyushu": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "kyushu",
+   "yoy": false
+  },
+  "mlit_orders_big50_detail": {
+   "file": "mlit_orders_big50_detail.json",
+   "key": "mfg",
+   "yoy": false
+  },
+  "reins_used_condo#deals": {
+   "file": "reins_used_condo.json",
+   "key": "deals",
+   "yoy": false
+  },
+  "reins_used_condo#price_sqm": {
+   "file": "reins_used_condo.json",
+   "key": "price_sqm",
+   "yoy": false
+  },
+  "reins_used_condo": {
+   "file": "reins_used_condo.json",
+   "key": "deals",
+   "yoy": false
+  },
+  "meti_retail_gyoshu#auto": {
+   "file": "meti_retail_gyoshu.json",
+   "key": "auto",
+   "yoy": true
+  },
+  "meti_retail_gyoshu#machinery": {
+   "file": "meti_retail_gyoshu.json",
+   "key": "machinery",
+   "yoy": true
+  },
+  "meti_retail_gyoshu#other": {
+   "file": "meti_retail_gyoshu.json",
+   "key": "other",
+   "yoy": true
+  },
+  "meti_retail_gyoshu": {
+   "file": "meti_retail_gyoshu.json",
+   "key": "auto",
+   "yoy": true
+  },
+  "meti_retail_types#machinery": {
+   "file": "meti_retail_types.json",
+   "key": "machinery",
+   "yoy": false
+  },
+  "meti_retail_types#drug_cosme": {
+   "file": "meti_retail_types.json",
+   "key": "drug_cosme",
+   "yoy": false
+  },
+  "meti_retail_types#nonstore": {
+   "file": "meti_retail_types.json",
+   "key": "nonstore",
+   "yoy": false
+  },
+  "meti_retail_types": {
+   "file": "meti_retail_types.json",
+   "key": "machinery",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#books": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "books",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#magazines": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "magazines",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#toys": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "toys",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#instruments": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "instruments",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#writing": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "writing",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#sports_club": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "sports_club",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#game_entry": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "game_entry",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#show_entry": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "show_entry",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#lodging": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "lodging",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#overseas_pack": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "overseas_pack",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#bed": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "bed",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#furniture": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "furniture",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#durables": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "durables",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#car_purchase": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "car_purchase",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#car_parts": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "car_parts",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#fixtures": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "fixtures",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#repair": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "repair",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home#garden": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "garden",
+   "yoy": false
+  },
+  "mic_kakei_leisure_home": {
+   "file": "mic_kakei_leisure_home.json",
+   "key": "books",
+   "yoy": false
+  },
+  "mic_service_lodging_amusement#lodging": {
+   "file": "mic_service_lodging_amusement.json",
+   "key": "lodging",
+   "yoy": false
+  },
+  "mic_service_lodging_amusement#amusement": {
+   "file": "mic_service_lodging_amusement.json",
+   "key": "amusement",
+   "yoy": false
+  },
+  "mic_service_lodging_amusement": {
+   "file": "mic_service_lodging_amusement.json",
+   "key": "lodging",
+   "yoy": false
+  },
+  "moj_japanese_departures#total": {
+   "file": "moj_japanese_departures.json",
+   "key": "total",
+   "yoy": false
+  },
+  "moj_japanese_departures": {
+   "file": "moj_japanese_departures.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_drug_food#food": {
+   "file": "meti_drug_food.json",
+   "key": "food",
+   "yoy": true
+  },
+  "meti_drug_food": {
+   "file": "meti_drug_food.json",
+   "key": "food",
+   "yoy": true
+  },
+  "meti_super_items#food": {
+   "file": "meti_super_items.json",
+   "key": "food",
+   "yoy": true
+  },
+  "meti_super_items#food_existing": {
+   "file": "meti_super_items.json",
+   "key": "food_existing",
+   "yoy": false
+  },
+  "meti_super_items#household": {
+   "file": "meti_super_items.json",
+   "key": "household",
+   "yoy": true
+  },
+  "meti_super_items#household_existing": {
+   "file": "meti_super_items.json",
+   "key": "household_existing",
+   "yoy": false
+  },
+  "meti_super_items": {
+   "file": "meti_super_items.json",
+   "key": "food",
+   "yoy": true
+  },
+  "mic_cpi_food#food_ex_fresh": {
+   "file": "mic_cpi_food.json",
+   "key": "food_ex_fresh",
+   "yoy": false
+  },
+  "mic_cpi_food#egg": {
+   "file": "mic_cpi_food.json",
+   "key": "egg",
+   "yoy": false
+  },
+  "mic_cpi_food": {
+   "file": "mic_cpi_food.json",
+   "key": "food_ex_fresh",
+   "yoy": false
+  },
+  "mic_kakei_bicycle#total": {
+   "file": "mic_kakei_bicycle.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mic_kakei_bicycle": {
+   "file": "mic_kakei_bicycle.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mic_kakei_food#bread": {
+   "file": "mic_kakei_food.json",
+   "key": "bread",
+   "yoy": false
+  },
+  "mic_kakei_food#tofu": {
+   "file": "mic_kakei_food.json",
+   "key": "tofu",
+   "yoy": false
+  },
+  "mic_kakei_food#tsuyu_tare": {
+   "file": "mic_kakei_food.json",
+   "key": "tsuyu_tare",
+   "yoy": false
+  },
+  "mic_kakei_food#ice": {
+   "file": "mic_kakei_food.json",
+   "key": "ice",
+   "yoy": false
+  },
+  "mic_kakei_food#yogurt": {
+   "file": "mic_kakei_food.json",
+   "key": "yogurt",
+   "yoy": false
+  },
+  "mic_kakei_food#egg": {
+   "file": "mic_kakei_food.json",
+   "key": "egg",
+   "yoy": false
+  },
+  "mic_kakei_food#prepared": {
+   "file": "mic_kakei_food.json",
+   "key": "prepared",
+   "yoy": false
+  },
+  "mic_kakei_food#tea_drink": {
+   "file": "mic_kakei_food.json",
+   "key": "tea_drink",
+   "yoy": false
+  },
+  "mic_kakei_food#shochu": {
+   "file": "mic_kakei_food.json",
+   "key": "shochu",
+   "yoy": false
+  },
+  "mic_kakei_food": {
+   "file": "mic_kakei_food.json",
+   "key": "bread",
+   "yoy": false
+  },
+  "mic_kakei_items#yofuku": {
+   "file": "mic_kakei_items.json",
+   "key": "yofuku",
+   "yoy": false
+  },
+  "mof_gold_export_price#jpy_per_g": {
+   "file": "mof_gold_export_price.json",
+   "key": "jpy_per_g",
+   "yoy": false
+  },
+  "mof_gold_export_price": {
+   "file": "mof_gold_export_price.json",
+   "key": "jpy_per_g",
+   "yoy": false
+  },
+  "boj_cgpi_fuel#diesel": {
+   "file": "boj_cgpi_fuel.json",
+   "key": "diesel",
+   "yoy": false
+  },
+  "boj_cgpi_fuel#jet": {
+   "file": "boj_cgpi_fuel.json",
+   "key": "jet",
+   "yoy": false
+  },
+  "boj_cgpi_fuel#lube": {
+   "file": "boj_cgpi_fuel.json",
+   "key": "lube",
+   "yoy": false
+  },
+  "boj_cgpi_fuel": {
+   "file": "boj_cgpi_fuel.json",
+   "key": "diesel",
+   "yoy": false
+  },
+  "cao_machinery_orders_demand#gov_sa": {
+   "file": "cao_machinery_orders_demand.json",
+   "key": "gov_sa",
+   "yoy": false
+  },
+  "cao_machinery_orders_demand#nonmfg_sa": {
+   "file": "cao_machinery_orders_demand.json",
+   "key": "nonmfg_sa",
+   "yoy": false
+  },
+  "cao_machinery_orders_demand": {
+   "file": "cao_machinery_orders_demand.json",
+   "key": "gov_sa",
+   "yoy": false
+  },
+  "cao_orders_by_type#machine_tool": {
+   "file": "cao_orders_by_type.json",
+   "key": "machine_tool",
+   "yoy": false
+  },
+  "cao_orders_by_type#robot": {
+   "file": "cao_orders_by_type.json",
+   "key": "robot",
+   "yoy": false
+  },
+  "cao_orders_by_type#metalwork": {
+   "file": "cao_orders_by_type.json",
+   "key": "metalwork",
+   "yoy": false
+  },
+  "cao_orders_by_type#plastic": {
+   "file": "cao_orders_by_type.json",
+   "key": "plastic",
+   "yoy": false
+  },
+  "cao_orders_by_type#construction": {
+   "file": "cao_orders_by_type.json",
+   "key": "construction",
+   "yoy": false
+  },
+  "cao_orders_by_type#pump_fan": {
+   "file": "cao_orders_by_type.json",
+   "key": "pump_fan",
+   "yoy": false
+  },
+  "cao_orders_by_type#elec_meas": {
+   "file": "cao_orders_by_type.json",
+   "key": "elec_meas",
+   "yoy": false
+  },
+  "cao_orders_by_type#ship": {
+   "file": "cao_orders_by_type.json",
+   "key": "ship",
+   "yoy": false
+  },
+  "cao_orders_by_type": {
+   "file": "cao_orders_by_type.json",
+   "key": "machine_tool",
+   "yoy": false
+  },
+  "fx_jpy#usd": {
+   "file": "fx_jpy.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "fx_jpy#eur": {
+   "file": "fx_jpy.json",
+   "key": "eur",
+   "yoy": false
+  },
+  "fx_jpy": {
+   "file": "fx_jpy.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "fx_usdjpy#usdjpy": {
+   "file": "fx_usdjpy.json",
+   "key": "usdjpy",
+   "yoy": false
+  },
+  "fx_usdjpy": {
+   "file": "fx_usdjpy.json",
+   "key": "usdjpy",
+   "yoy": false
+  },
+  "jnto_inbound_cn#cn": {
+   "file": "jnto_inbound_cn.json",
+   "key": "cn",
+   "yoy": false
+  },
+  "jnto_inbound_cn": {
+   "file": "jnto_inbound_cn.json",
+   "key": "cn",
+   "yoy": false
+  },
+  "kr_exports_memory#total": {
+   "file": "kr_exports_memory.json",
+   "key": "total",
+   "yoy": false
+  },
+  "kr_exports_memory#dram": {
+   "file": "kr_exports_memory.json",
+   "key": "dram",
+   "yoy": false
+  },
+  "kr_exports_memory#mcp": {
+   "file": "kr_exports_memory.json",
+   "key": "mcp",
+   "yoy": false
+  },
+  "kr_exports_memory": {
+   "file": "kr_exports_memory.json",
+   "key": "total",
+   "yoy": false
+  },
+  "kr_exports_semi#value": {
+   "file": "kr_exports_semi.json",
+   "key": "value",
+   "yoy": false
+  },
+  "kr_exports_semi": {
+   "file": "kr_exports_semi.json",
+   "key": "value",
+   "yoy": false
+  },
+  "kr_im_8486#total": {
+   "file": "kr_im_8486.json",
+   "key": "total",
+   "yoy": false
+  },
+  "kr_im_8486": {
+   "file": "kr_im_8486.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_auto_production#passenger": {
+   "file": "meti_auto_production.json",
+   "key": "passenger",
+   "yoy": false
+  },
+  "meti_auto_production": {
+   "file": "meti_auto_production.json",
+   "key": "passenger",
+   "yoy": false
+  },
+  "meti_conveyor_belt#sales": {
+   "file": "meti_conveyor_belt.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "meti_conveyor_belt": {
+   "file": "meti_conveyor_belt.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "meti_crude_steel#total": {
+   "file": "meti_crude_steel.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_crude_steel": {
+   "file": "meti_crude_steel.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_drug_items#beauty": {
+   "file": "meti_drug_items.json",
+   "key": "beauty",
+   "yoy": false
+  },
+  "meti_drug_items#toiletry": {
+   "file": "meti_drug_items.json",
+   "key": "toiletry",
+   "yoy": false
+  },
+  "meti_drug_items": {
+   "file": "meti_drug_items.json",
+   "key": "beauty",
+   "yoy": false
+  },
+  "meti_ethylene#production": {
+   "file": "meti_ethylene.json",
+   "key": "production",
+   "yoy": false
+  },
+  "meti_ethylene": {
+   "file": "meti_ethylene.json",
+   "key": "production",
+   "yoy": false
+  },
+  "meti_fet_sales#total": {
+   "file": "meti_fet_sales.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_fet_sales": {
+   "file": "meti_fet_sales.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_machining_center#total": {
+   "file": "meti_machining_center.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_machining_center": {
+   "file": "meti_machining_center.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_prod_connector#total": {
+   "file": "meti_prod_connector.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_prod_connector#pcb": {
+   "file": "meti_prod_connector.json",
+   "key": "pcb",
+   "yoy": false
+  },
+  "meti_prod_connector": {
+   "file": "meti_prod_connector.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_prod_construction#crane_sales": {
+   "file": "meti_prod_construction.json",
+   "key": "crane_sales",
+   "yoy": false
+  },
+  "meti_prod_construction#concrete_sales": {
+   "file": "meti_prod_construction.json",
+   "key": "concrete_sales",
+   "yoy": false
+  },
+  "meti_prod_construction": {
+   "file": "meti_prod_construction.json",
+   "key": "crane_sales",
+   "yoy": false
+  },
+  "meti_prod_electronics#rigid_module": {
+   "file": "meti_prod_electronics.json",
+   "key": "rigid_module",
+   "yoy": false
+  },
+  "meti_prod_electronics#pcb_ssds": {
+   "file": "meti_prod_electronics.json",
+   "key": "pcb_ssds",
+   "yoy": false
+  },
+  "meti_prod_electronics#keyphone": {
+   "file": "meti_prod_electronics.json",
+   "key": "keyphone",
+   "yoy": false
+  },
+  "meti_prod_electronics#atm": {
+   "file": "meti_prod_electronics.json",
+   "key": "atm",
+   "yoy": false
+  },
+  "meti_prod_electronics": {
+   "file": "meti_prod_electronics.json",
+   "key": "rigid_module",
+   "yoy": false
+  },
+  "meti_prod_fluid_power#pneu": {
+   "file": "meti_prod_fluid_power.json",
+   "key": "pneu",
+   "yoy": false
+  },
+  "meti_prod_fluid_power#hyd_valve": {
+   "file": "meti_prod_fluid_power.json",
+   "key": "hyd_valve",
+   "yoy": false
+  },
+  "meti_prod_fluid_power#hyd_pump": {
+   "file": "meti_prod_fluid_power.json",
+   "key": "hyd_pump",
+   "yoy": false
+  },
+  "meti_prod_fluid_power": {
+   "file": "meti_prod_fluid_power.json",
+   "key": "pneu",
+   "yoy": false
+  },
+  "meti_prod_molds#die_press": {
+   "file": "meti_prod_molds.json",
+   "key": "die_press",
+   "yoy": false
+  },
+  "meti_prod_molds#die_plastic": {
+   "file": "meti_prod_molds.json",
+   "key": "die_plastic",
+   "yoy": false
+  },
+  "meti_prod_molds": {
+   "file": "meti_prod_molds.json",
+   "key": "die_press",
+   "yoy": false
+  },
+  "meti_prod_plc#total": {
+   "file": "meti_prod_plc.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_prod_plc": {
+   "file": "meti_prod_plc.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_prod_robot#total": {
+   "file": "meti_prod_robot.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_prod_robot": {
+   "file": "meti_prod_robot.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_prod_semi_equip#wafer": {
+   "file": "meti_prod_semi_equip.json",
+   "key": "wafer",
+   "yoy": false
+  },
+  "meti_prod_semi_equip#assembly": {
+   "file": "meti_prod_semi_equip.json",
+   "key": "assembly",
+   "yoy": false
+  },
+  "meti_prod_semi_equip#related": {
+   "file": "meti_prod_semi_equip.json",
+   "key": "related",
+   "yoy": false
+  },
+  "meti_prod_semi_equip": {
+   "file": "meti_prod_semi_equip.json",
+   "key": "wafer",
+   "yoy": false
+  },
+  "meti_prod_wire#other": {
+   "file": "meti_prod_wire.json",
+   "key": "other",
+   "yoy": false
+  },
+  "meti_prod_wire#appliance": {
+   "file": "meti_prod_wire.json",
+   "key": "appliance",
+   "yoy": false
+  },
+  "meti_prod_wire": {
+   "file": "meti_prod_wire.json",
+   "key": "other",
+   "yoy": false
+  },
+  "meti_refractory#bricks": {
+   "file": "meti_refractory.json",
+   "key": "bricks",
+   "yoy": false
+  },
+  "meti_refractory#monolithic": {
+   "file": "meti_refractory.json",
+   "key": "monolithic",
+   "yoy": false
+  },
+  "meti_refractory#total": {
+   "file": "meti_refractory.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_refractory": {
+   "file": "meti_refractory.json",
+   "key": "bricks",
+   "yoy": false
+  },
+  "meti_rubber_belt#timing": {
+   "file": "meti_rubber_belt.json",
+   "key": "timing",
+   "yoy": false
+  },
+  "meti_rubber_belt#other": {
+   "file": "meti_rubber_belt.json",
+   "key": "other",
+   "yoy": false
+  },
+  "meti_rubber_belt#total": {
+   "file": "meti_rubber_belt.json",
+   "key": "total",
+   "yoy": false
+  },
+  "meti_rubber_belt": {
+   "file": "meti_rubber_belt.json",
+   "key": "timing",
+   "yoy": false
+  },
+  "mic_cpi_mushroom#shimeji": {
+   "file": "mic_cpi_mushroom.json",
+   "key": "shimeji",
+   "yoy": false
+  },
+  "mic_cpi_mushroom#enoki": {
+   "file": "mic_cpi_mushroom.json",
+   "key": "enoki",
+   "yoy": false
+  },
+  "mic_cpi_mushroom#fresh_veg": {
+   "file": "mic_cpi_mushroom.json",
+   "key": "fresh_veg",
+   "yoy": false
+  },
+  "mic_cpi_mushroom": {
+   "file": "mic_cpi_mushroom.json",
+   "key": "shimeji",
+   "yoy": false
+  },
+  "mkt_memory_contract#nand_128g_mlc": {
+   "file": "mkt_memory_contract.json",
+   "key": "nand_128g_mlc",
+   "yoy": false
+  },
+  "mkt_memory_contract#ddr4_8g": {
+   "file": "mkt_memory_contract.json",
+   "key": "ddr4_8g",
+   "yoy": false
+  },
+  "mkt_memory_contract": {
+   "file": "mkt_memory_contract.json",
+   "key": "nand_128g_mlc",
+   "yoy": false
+  },
+  "mlit_rail_kinki#total": {
+   "file": "mlit_rail_kinki.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mlit_rail_kinki#noncommuter": {
+   "file": "mlit_rail_kinki.json",
+   "key": "noncommuter",
+   "yoy": false
+  },
+  "mlit_rail_kinki": {
+   "file": "mlit_rail_kinki.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mlit_truck_tonnage#commercial": {
+   "file": "mlit_truck_tonnage.json",
+   "key": "commercial",
+   "yoy": false
+  },
+  "mlit_truck_tonnage": {
+   "file": "mlit_truck_tonnage.json",
+   "key": "commercial",
+   "yoy": false
+  },
+  "px_aluminum#usd_t": {
+   "file": "px_aluminum.json",
+   "key": "usd_t",
+   "yoy": false
+  },
+  "px_aluminum": {
+   "file": "px_aluminum.json",
+   "key": "usd_t",
+   "yoy": false
+  },
+  "px_aluminum_trade#scrap_ex_kr": {
+   "file": "px_aluminum_trade.json",
+   "key": "scrap_ex_kr",
+   "yoy": false
+  },
+  "px_aluminum_trade#ingot_im_au": {
+   "file": "px_aluminum_trade.json",
+   "key": "ingot_im_au",
+   "yoy": false
+  },
+  "px_aluminum_trade": {
+   "file": "px_aluminum_trade.json",
+   "key": "scrap_ex_kr",
+   "yoy": false
+  },
+  "px_beef_import#au_frozen": {
+   "file": "px_beef_import.json",
+   "key": "au_frozen",
+   "yoy": false
+  },
+  "px_beef_import": {
+   "file": "px_beef_import.json",
+   "key": "au_frozen",
+   "yoy": false
+  },
+  "px_brent#usd": {
+   "file": "px_brent.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "px_brent": {
+   "file": "px_brent.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "px_copper#usd": {
+   "file": "px_copper.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "px_copper#jpy": {
+   "file": "px_copper.json",
+   "key": "jpy",
+   "yoy": false
+  },
+  "px_copper": {
+   "file": "px_copper.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "px_dram_ddr4#spot": {
+   "file": "px_dram_ddr4.json",
+   "key": "spot",
+   "yoy": false
+  },
+  "px_dram_ddr4": {
+   "file": "px_dram_ddr4.json",
+   "key": "spot",
+   "yoy": false
+  },
+  "px_hotroll_export#kr": {
+   "file": "px_hotroll_export.json",
+   "key": "kr",
+   "yoy": false
+  },
+  "px_hotroll_export": {
+   "file": "px_hotroll_export.json",
+   "key": "kr",
+   "yoy": false
+  },
+  "px_jetfuel#usd_gal": {
+   "file": "px_jetfuel.json",
+   "key": "usd_gal",
+   "yoy": false
+  },
+  "px_jetfuel#jpy_l": {
+   "file": "px_jetfuel.json",
+   "key": "jpy_l",
+   "yoy": false
+  },
+  "px_jetfuel": {
+   "file": "px_jetfuel.json",
+   "key": "usd_gal",
+   "yoy": false
+  },
+  "px_lpg_import#propane_us": {
+   "file": "px_lpg_import.json",
+   "key": "propane_us",
+   "yoy": false
+  },
+  "px_lpg_import": {
+   "file": "px_lpg_import.json",
+   "key": "propane_us",
+   "yoy": false
+  },
+  "px_naphtha_import#uae": {
+   "file": "px_naphtha_import.json",
+   "key": "uae",
+   "yoy": false
+  },
+  "px_naphtha_import": {
+   "file": "px_naphtha_import.json",
+   "key": "uae",
+   "yoy": false
+  },
+  "px_silver#usd": {
+   "file": "px_silver.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "px_silver": {
+   "file": "px_silver.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "px_tin#usd": {
+   "file": "px_tin.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "px_tin": {
+   "file": "px_tin.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "px_usdjpy#usdjpy": {
+   "file": "px_usdjpy.json",
+   "key": "usdjpy",
+   "yoy": false
+  },
+  "px_usdjpy": {
+   "file": "px_usdjpy.json",
+   "key": "usdjpy",
+   "yoy": false
+  },
+  "th_ex_847170#total": {
+   "file": "th_ex_847170.json",
+   "key": "total",
+   "yoy": false
+  },
+  "th_ex_847170": {
+   "file": "th_ex_847170.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_3208#value": {
+   "file": "trade_ex_3208.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_3208": {
+   "file": "trade_ex_3208.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_321519#value": {
+   "file": "trade_ex_321519.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_321519#price": {
+   "file": "trade_ex_321519.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_ex_321519": {
+   "file": "trade_ex_321519.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_3304#world": {
+   "file": "trade_ex_3304.json",
+   "key": "world",
+   "yoy": false
+  },
+  "trade_ex_3304#cn": {
+   "file": "trade_ex_3304.json",
+   "key": "cn",
+   "yoy": false
+  },
+  "trade_ex_3304#cn_price": {
+   "file": "trade_ex_3304.json",
+   "key": "cn_price",
+   "yoy": false
+  },
+  "trade_ex_3304": {
+   "file": "trade_ex_3304.json",
+   "key": "world",
+   "yoy": false
+  },
+  "trade_ex_3403#total": {
+   "file": "trade_ex_3403.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_3403": {
+   "file": "trade_ex_3403.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_370790#amt": {
+   "file": "trade_ex_370790.json",
+   "key": "amt",
+   "yoy": false
+  },
+  "trade_ex_370790#up": {
+   "file": "trade_ex_370790.json",
+   "key": "up",
+   "yoy": false
+  },
+  "trade_ex_370790": {
+   "file": "trade_ex_370790.json",
+   "key": "amt",
+   "yoy": false
+  },
+  "trade_ex_3810#value": {
+   "file": "trade_ex_3810.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_3810": {
+   "file": "trade_ex_3810.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_390730#amt": {
+   "file": "trade_ex_390730.json",
+   "key": "amt",
+   "yoy": false
+  },
+  "trade_ex_390730#up": {
+   "file": "trade_ex_390730.json",
+   "key": "up",
+   "yoy": false
+  },
+  "trade_ex_390730": {
+   "file": "trade_ex_390730.json",
+   "key": "amt",
+   "yoy": false
+  },
+  "trade_ex_4010#total": {
+   "file": "trade_ex_4010.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_4010": {
+   "file": "trade_ex_4010.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_7318#value": {
+   "file": "trade_ex_7318.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_7318": {
+   "file": "trade_ex_7318.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8207#value": {
+   "file": "trade_ex_8207.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8207": {
+   "file": "trade_ex_8207.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_820750#value": {
+   "file": "trade_ex_820750.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_820750#price": {
+   "file": "trade_ex_820750.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_ex_820750": {
+   "file": "trade_ex_820750.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8209#value": {
+   "file": "trade_ex_8209.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8209#price": {
+   "file": "trade_ex_8209.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_ex_8209": {
+   "file": "trade_ex_8209.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8413#value": {
+   "file": "trade_ex_8413.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8413": {
+   "file": "trade_ex_8413.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_841410#value": {
+   "file": "trade_ex_841410.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_841410": {
+   "file": "trade_ex_841410.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_842952#value": {
+   "file": "trade_ex_842952.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_842952": {
+   "file": "trade_ex_842952.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8438#bakery": {
+   "file": "trade_ex_8438.json",
+   "key": "bakery",
+   "yoy": false
+  },
+  "trade_ex_8438#other": {
+   "file": "trade_ex_8438.json",
+   "key": "other",
+   "yoy": false
+  },
+  "trade_ex_8438": {
+   "file": "trade_ex_8438.json",
+   "key": "bakery",
+   "yoy": false
+  },
+  "trade_ex_8456#value": {
+   "file": "trade_ex_8456.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8456": {
+   "file": "trade_ex_8456.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8457#value": {
+   "file": "trade_ex_8457.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8457": {
+   "file": "trade_ex_8457.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8460#value": {
+   "file": "trade_ex_8460.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8460": {
+   "file": "trade_ex_8460.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8462#value": {
+   "file": "trade_ex_8462.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8462": {
+   "file": "trade_ex_8462.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8466#value": {
+   "file": "trade_ex_8466.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8466": {
+   "file": "trade_ex_8466.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8477#cn": {
+   "file": "trade_ex_8477.json",
+   "key": "cn",
+   "yoy": false
+  },
+  "trade_ex_8477#us": {
+   "file": "trade_ex_8477.json",
+   "key": "us",
+   "yoy": false
+  },
+  "trade_ex_8477#blow": {
+   "file": "trade_ex_8477.json",
+   "key": "blow",
+   "yoy": false
+  },
+  "trade_ex_8477": {
+   "file": "trade_ex_8477.json",
+   "key": "cn",
+   "yoy": false
+  },
+  "trade_ex_847950#value": {
+   "file": "trade_ex_847950.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_847950#qty": {
+   "file": "trade_ex_847950.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "trade_ex_847950": {
+   "file": "trade_ex_847950.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8481#value": {
+   "file": "trade_ex_8481.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8481": {
+   "file": "trade_ex_8481.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8482#total": {
+   "file": "trade_ex_8482.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8482": {
+   "file": "trade_ex_8482.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8486#total": {
+   "file": "trade_ex_8486.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8486#wafer": {
+   "file": "trade_ex_8486.json",
+   "key": "wafer",
+   "yoy": false
+  },
+  "trade_ex_8486#parts": {
+   "file": "trade_ex_8486.json",
+   "key": "parts",
+   "yoy": false
+  },
+  "trade_ex_8486": {
+   "file": "trade_ex_8486.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_848630#value": {
+   "file": "trade_ex_848630.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_848630": {
+   "file": "trade_ex_848630.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_850152#value": {
+   "file": "trade_ex_850152.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_850152": {
+   "file": "trade_ex_850152.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_850760#mx": {
+   "file": "trade_ex_850760.json",
+   "key": "mx",
+   "yoy": false
+  },
+  "trade_ex_850760#us": {
+   "file": "trade_ex_850760.json",
+   "key": "us",
+   "yoy": false
+  },
+  "trade_ex_850760#mx_price": {
+   "file": "trade_ex_850760.json",
+   "key": "mx_price",
+   "yoy": false
+  },
+  "trade_ex_850760": {
+   "file": "trade_ex_850760.json",
+   "key": "mx",
+   "yoy": false
+  },
+  "trade_ex_8515#total": {
+   "file": "trade_ex_8515.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8515": {
+   "file": "trade_ex_8515.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_851762#value": {
+   "file": "trade_ex_851762.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_851762": {
+   "file": "trade_ex_851762.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8519#total": {
+   "file": "trade_ex_8519.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8519": {
+   "file": "trade_ex_8519.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8532#total": {
+   "file": "trade_ex_8532.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8532#alu": {
+   "file": "trade_ex_8532.json",
+   "key": "alu",
+   "yoy": false
+  },
+  "trade_ex_8532#alu_price": {
+   "file": "trade_ex_8532.json",
+   "key": "alu_price",
+   "yoy": false
+  },
+  "trade_ex_8532": {
+   "file": "trade_ex_8532.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_853224#value": {
+   "file": "trade_ex_853224.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_853224#price": {
+   "file": "trade_ex_853224.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_ex_853224#qty": {
+   "file": "trade_ex_853224.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "trade_ex_853224": {
+   "file": "trade_ex_853224.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8532_cn#value": {
+   "file": "trade_ex_8532_cn.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8532_cn": {
+   "file": "trade_ex_8532_cn.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_853340#value": {
+   "file": "trade_ex_853340.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_853340": {
+   "file": "trade_ex_853340.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_853620#value": {
+   "file": "trade_ex_853620.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_853620": {
+   "file": "trade_ex_853620.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_853669#value": {
+   "file": "trade_ex_853669.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_853669": {
+   "file": "trade_ex_853669.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_853670#total": {
+   "file": "trade_ex_853670.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_853670#us": {
+   "file": "trade_ex_853670.json",
+   "key": "us",
+   "yoy": false
+  },
+  "trade_ex_853670": {
+   "file": "trade_ex_853670.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8541#total": {
+   "file": "trade_ex_8541.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8541": {
+   "file": "trade_ex_8541.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_854160#value": {
+   "file": "trade_ex_854160.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_854160#price": {
+   "file": "trade_ex_854160.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_ex_854160#qty": {
+   "file": "trade_ex_854160.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "trade_ex_854160": {
+   "file": "trade_ex_854160.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8541_power#total": {
+   "file": "trade_ex_8541_power.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8541_power#tr": {
+   "file": "trade_ex_8541_power.json",
+   "key": "tr",
+   "yoy": false
+  },
+  "trade_ex_8541_power#diode": {
+   "file": "trade_ex_8541_power.json",
+   "key": "diode",
+   "yoy": false
+  },
+  "trade_ex_8541_power": {
+   "file": "trade_ex_8541_power.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8542#total": {
+   "file": "trade_ex_8542.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8542": {
+   "file": "trade_ex_8542.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_854232#value": {
+   "file": "trade_ex_854232.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_854232#price": {
+   "file": "trade_ex_854232.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_ex_854232": {
+   "file": "trade_ex_854232.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_854239#value": {
+   "file": "trade_ex_854239.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_854239#price": {
+   "file": "trade_ex_854239.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_ex_854239": {
+   "file": "trade_ex_854239.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8708_us#value": {
+   "file": "trade_ex_8708_us.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8708_us": {
+   "file": "trade_ex_8708_us.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8807#total": {
+   "file": "trade_ex_8807.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_8807": {
+   "file": "trade_ex_8807.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_901890#value": {
+   "file": "trade_ex_901890.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_901890": {
+   "file": "trade_ex_901890.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_9025#total": {
+   "file": "trade_ex_9025.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_9025": {
+   "file": "trade_ex_9025.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_9026#total": {
+   "file": "trade_ex_9026.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_9026#flow": {
+   "file": "trade_ex_9026.json",
+   "key": "flow",
+   "yoy": false
+  },
+  "trade_ex_9026": {
+   "file": "trade_ex_9026.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_9027#total": {
+   "file": "trade_ex_9027.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_9027#gas": {
+   "file": "trade_ex_9027.json",
+   "key": "gas",
+   "yoy": false
+  },
+  "trade_ex_9027": {
+   "file": "trade_ex_9027.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_903082#value": {
+   "file": "trade_ex_903082.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_903082": {
+   "file": "trade_ex_903082.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_9031#total": {
+   "file": "trade_ex_9031.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_9031": {
+   "file": "trade_ex_9031.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_9032#total": {
+   "file": "trade_ex_9032.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_9032": {
+   "file": "trade_ex_9032.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_fluid_power#pneu_cyl": {
+   "file": "trade_ex_fluid_power.json",
+   "key": "pneu_cyl",
+   "yoy": false
+  },
+  "trade_ex_fluid_power#valve": {
+   "file": "trade_ex_fluid_power.json",
+   "key": "valve",
+   "yoy": false
+  },
+  "trade_ex_fluid_power#hyd_motor": {
+   "file": "trade_ex_fluid_power.json",
+   "key": "hyd_motor",
+   "yoy": false
+  },
+  "trade_ex_fluid_power": {
+   "file": "trade_ex_fluid_power.json",
+   "key": "pneu_cyl",
+   "yoy": false
+  },
+  "trade_ex_machine_tool#lathe": {
+   "file": "trade_ex_machine_tool.json",
+   "key": "lathe",
+   "yoy": false
+  },
+  "trade_ex_machine_tool#parts": {
+   "file": "trade_ex_machine_tool.json",
+   "key": "parts",
+   "yoy": false
+  },
+  "trade_ex_machine_tool": {
+   "file": "trade_ex_machine_tool.json",
+   "key": "lathe",
+   "yoy": false
+  },
+  "trade_ex_optical#total": {
+   "file": "trade_ex_optical.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_optical#fiber": {
+   "file": "trade_ex_optical.json",
+   "key": "fiber",
+   "yoy": false
+  },
+  "trade_ex_optical#cable": {
+   "file": "trade_ex_optical.json",
+   "key": "cable",
+   "yoy": false
+  },
+  "trade_ex_optical#us": {
+   "file": "trade_ex_optical.json",
+   "key": "us",
+   "yoy": false
+  },
+  "trade_ex_optical#fiber_px": {
+   "file": "trade_ex_optical.json",
+   "key": "fiber_px",
+   "yoy": false
+  },
+  "trade_ex_optical": {
+   "file": "trade_ex_optical.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_ex_power_equip#sum": {
+   "file": "trade_ex_power_equip.json",
+   "key": "sum",
+   "yoy": false
+  },
+  "trade_ex_power_equip#t8504": {
+   "file": "trade_ex_power_equip.json",
+   "key": "t8504",
+   "yoy": false
+  },
+  "trade_ex_power_equip#t8535": {
+   "file": "trade_ex_power_equip.json",
+   "key": "t8535",
+   "yoy": false
+  },
+  "trade_ex_power_equip#t8537": {
+   "file": "trade_ex_power_equip.json",
+   "key": "t8537",
+   "yoy": false
+  },
+  "trade_ex_power_equip": {
+   "file": "trade_ex_power_equip.json",
+   "key": "sum",
+   "yoy": false
+  },
+  "trade_im_270112#price": {
+   "file": "trade_im_270112.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_270112": {
+   "file": "trade_im_270112.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_2709#price": {
+   "file": "trade_im_2709.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_2709": {
+   "file": "trade_im_2709.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_271111#price": {
+   "file": "trade_im_271111.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_271111": {
+   "file": "trade_im_271111.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_271112#price": {
+   "file": "trade_im_271112.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_271112#qty": {
+   "file": "trade_im_271112.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "trade_im_271112": {
+   "file": "trade_im_271112.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_401110_cn#qty": {
+   "file": "trade_im_401110_cn.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "trade_im_401110_cn": {
+   "file": "trade_im_401110_cn.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "trade_im_8101#price": {
+   "file": "trade_im_8101.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_8101#value": {
+   "file": "trade_im_8101.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_8101": {
+   "file": "trade_im_8101.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_8103#price": {
+   "file": "trade_im_8103.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_8103#value": {
+   "file": "trade_im_8103.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_8103": {
+   "file": "trade_im_8103.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_844331#value": {
+   "file": "trade_im_844331.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_844331#qty": {
+   "file": "trade_im_844331.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "trade_im_844331#price": {
+   "file": "trade_im_844331.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_844331": {
+   "file": "trade_im_844331.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_847130_cn#value": {
+   "file": "trade_im_847130_cn.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_847130_cn": {
+   "file": "trade_im_847130_cn.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_847150#value": {
+   "file": "trade_im_847150.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_847150": {
+   "file": "trade_im_847150.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_850760#total": {
+   "file": "trade_im_850760.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_im_850760": {
+   "file": "trade_im_850760.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_im_853669#value": {
+   "file": "trade_im_853669.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_853669": {
+   "file": "trade_im_853669.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_8542#total": {
+   "file": "trade_im_8542.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_im_8542": {
+   "file": "trade_im_8542.json",
+   "key": "total",
+   "yoy": false
+  },
+  "trade_im_beef#chilled_px": {
+   "file": "trade_im_beef.json",
+   "key": "chilled_px",
+   "yoy": false
+  },
+  "trade_im_beef#frozen_px": {
+   "file": "trade_im_beef.json",
+   "key": "frozen_px",
+   "yoy": false
+  },
+  "trade_im_beef": {
+   "file": "trade_im_beef.json",
+   "key": "chilled_px",
+   "yoy": false
+  },
+  "trade_im_naphtha#price": {
+   "file": "trade_im_naphtha.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_naphtha#value": {
+   "file": "trade_im_naphtha.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_naphtha": {
+   "file": "trade_im_naphtha.json",
+   "key": "price",
+   "yoy": false
+  },
+  "tw_abf_substrate#sum3": {
+   "file": "tw_abf_substrate.json",
+   "key": "sum3",
+   "yoy": false
+  },
+  "tw_abf_substrate#unimicron": {
+   "file": "tw_abf_substrate.json",
+   "key": "unimicron",
+   "yoy": false
+  },
+  "tw_abf_substrate#kinsus": {
+   "file": "tw_abf_substrate.json",
+   "key": "kinsus",
+   "yoy": false
+  },
+  "tw_abf_substrate#nanya_pcb": {
+   "file": "tw_abf_substrate.json",
+   "key": "nanya_pcb",
+   "yoy": false
+  },
+  "tw_abf_substrate": {
+   "file": "tw_abf_substrate.json",
+   "key": "sum3",
+   "yoy": false
+  },
+  "tw_osat_test#kyec": {
+   "file": "tw_osat_test.json",
+   "key": "kyec",
+   "yoy": false
+  },
+  "tw_osat_test#pti": {
+   "file": "tw_osat_test.json",
+   "key": "pti",
+   "yoy": false
+  },
+  "tw_osat_test": {
+   "file": "tw_osat_test.json",
+   "key": "kyec",
+   "yoy": false
+  },
+  "tw_tsmc_revenue#total": {
+   "file": "tw_tsmc_revenue.json",
+   "key": "total",
+   "yoy": false
+  },
+  "tw_tsmc_revenue": {
+   "file": "tw_tsmc_revenue.json",
+   "key": "total",
+   "yoy": false
+  },
+  "us_im_851762_th#value": {
+   "file": "us_im_851762_th.json",
+   "key": "value",
+   "yoy": false
+  },
+  "us_im_851762_th": {
+   "file": "us_im_851762_th.json",
+   "key": "value",
+   "yoy": false
+  },
+  "us_ip_motor_vehicles#total": {
+   "file": "us_ip_motor_vehicles.json",
+   "key": "total",
+   "yoy": false
+  },
+  "us_ip_motor_vehicles": {
+   "file": "us_ip_motor_vehicles.json",
+   "key": "total",
+   "yoy": false
+  },
+  "us_light_vehicle_sales#saar": {
+   "file": "us_light_vehicle_sales.json",
+   "key": "saar",
+   "yoy": false
+  },
+  "us_light_vehicle_sales": {
+   "file": "us_light_vehicle_sales.json",
+   "key": "saar",
+   "yoy": false
+  },
+  "us_retail_hobby_music#sales": {
+   "file": "us_retail_hobby_music.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "us_retail_hobby_music": {
+   "file": "us_retail_hobby_music.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "antiphishing_reports#reports": {
+   "file": "antiphishing_reports.json",
+   "key": "reports",
+   "yoy": false
+  },
+  "antiphishing_reports": {
+   "file": "antiphishing_reports.json",
+   "key": "reports",
+   "yoy": false
+  },
+  "boj_emoney#count": {
+   "file": "boj_emoney.json",
+   "key": "count",
+   "yoy": false
+  },
+  "boj_emoney": {
+   "file": "boj_emoney.json",
+   "key": "count",
+   "yoy": false
+  },
+  "boj_sppi_services#dev": {
+   "file": "boj_sppi_services.json",
+   "key": "dev",
+   "yoy": false
+  },
+  "boj_sppi_services#sys": {
+   "file": "boj_sppi_services.json",
+   "key": "sys",
+   "yoy": false
+  },
+  "boj_sppi_services#haken": {
+   "file": "boj_sppi_services.json",
+   "key": "haken",
+   "yoy": false
+  },
+  "boj_sppi_services#jimu": {
+   "file": "boj_sppi_services.json",
+   "key": "jimu",
+   "yoy": false
+  },
+  "boj_sppi_services": {
+   "file": "boj_sppi_services.json",
+   "key": "dev",
+   "yoy": false
+  },
+  "cao_orders_power_chem#thermal_hydro": {
+   "file": "cao_orders_power_chem.json",
+   "key": "thermal_hydro",
+   "yoy": false
+  },
+  "cao_orders_power_chem#nuclear": {
+   "file": "cao_orders_power_chem.json",
+   "key": "nuclear",
+   "yoy": false
+  },
+  "cao_orders_power_chem#chem": {
+   "file": "cao_orders_power_chem.json",
+   "key": "chem",
+   "yoy": false
+  },
+  "cao_orders_power_chem": {
+   "file": "cao_orders_power_chem.json",
+   "key": "thermal_hydro",
+   "yoy": false
+  },
+  "jreit_etf_1343#close": {
+   "file": "jreit_etf_1343.json",
+   "key": "close",
+   "yoy": false
+  },
+  "jreit_etf_1343": {
+   "file": "jreit_etf_1343.json",
+   "key": "close",
+   "yoy": false
+  },
+  "meti_retail_total": {
+   "file": "meti_retail.json",
+   "key": "total",
+   "yoy": true
+  },
+  "meti_retail_super": {
+   "file": "meti_retail.json",
+   "key": "super",
+   "yoy": true
+  },
+  "meti_retail_drug": {
+   "file": "meti_retail.json",
+   "key": "drug",
+   "yoy": true
+  },
+  "meti_retail_homecenter": {
+   "file": "meti_retail.json",
+   "key": "homecenter",
+   "yoy": true
+  },
+  "meti_retail_cvs": {
+   "file": "meti_retail.json",
+   "key": "cvs",
+   "yoy": true
+  },
+  "meti_retail_dept": {
+   "file": "meti_retail.json",
+   "key": "dept",
+   "yoy": true
+  },
+  "meti_retail_apparel": {
+   "file": "meti_retail.json",
+   "key": "apparel",
+   "yoy": true
+  },
+  "meti_svc_software": {
+   "file": "meti_service.json",
+   "key": "software",
+   "yoy": false
+  },
+  "meti_info_services": {
+   "file": "meti_service.json",
+   "key": "info_processing",
+   "yoy": false
+  },
+  "meti_service_ad": {
+   "file": "meti_service.json",
+   "key": "ad",
+   "yoy": false
+  },
+  "mhlw_new_openings_occ#it": {
+   "file": "mhlw_new_openings_occ.json",
+   "key": "it",
+   "yoy": false
+  },
+  "mhlw_new_openings_occ#jimu": {
+   "file": "mhlw_new_openings_occ.json",
+   "key": "jimu",
+   "yoy": false
+  },
+  "mhlw_new_openings_occ#svc": {
+   "file": "mhlw_new_openings_occ.json",
+   "key": "svc",
+   "yoy": false
+  },
+  "mhlw_new_openings_occ#kensetsu": {
+   "file": "mhlw_new_openings_occ.json",
+   "key": "kensetsu",
+   "yoy": false
+  },
+  "mhlw_new_openings_occ": {
+   "file": "mhlw_new_openings_occ.json",
+   "key": "it",
+   "yoy": false
+  },
+  "mhlw_occ_detail#care_ratio": {
+   "file": "mhlw_occ_detail.json",
+   "key": "care_ratio",
+   "yoy": false
+  },
+  "mhlw_occ_detail#nurse_new": {
+   "file": "mhlw_occ_detail.json",
+   "key": "nurse_new",
+   "yoy": false
+  },
+  "mhlw_occ_detail#dev_eng_new": {
+   "file": "mhlw_occ_detail.json",
+   "key": "dev_eng_new",
+   "yoy": false
+  },
+  "mhlw_occ_detail#medtech_new": {
+   "file": "mhlw_occ_detail.json",
+   "key": "medtech_new",
+   "yoy": false
+  },
+  "mhlw_occ_detail#haul_new": {
+   "file": "mhlw_occ_detail.json",
+   "key": "haul_new",
+   "yoy": false
+  },
+  "mhlw_occ_detail#pack_new": {
+   "file": "mhlw_occ_detail.json",
+   "key": "pack_new",
+   "yoy": false
+  },
+  "mhlw_occ_detail#prod_ratio": {
+   "file": "mhlw_occ_detail.json",
+   "key": "prod_ratio",
+   "yoy": false
+  },
+  "mhlw_occ_detail#assy_new": {
+   "file": "mhlw_occ_detail.json",
+   "key": "assy_new",
+   "yoy": false
+  },
+  "mhlw_occ_detail#it_ratio_ft": {
+   "file": "mhlw_occ_detail.json",
+   "key": "it_ratio_ft",
+   "yoy": false
+  },
+  "mhlw_occ_detail#mgr_new_ft": {
+   "file": "mhlw_occ_detail.json",
+   "key": "mgr_new_ft",
+   "yoy": false
+  },
+  "mhlw_occ_detail#pt_total_new": {
+   "file": "mhlw_occ_detail.json",
+   "key": "pt_total_new",
+   "yoy": false
+  },
+  "mhlw_occ_detail#ft_total_new": {
+   "file": "mhlw_occ_detail.json",
+   "key": "ft_total_new",
+   "yoy": false
+  },
+  "mhlw_occ_detail#civil_eng_new_ft": {
+   "file": "mhlw_occ_detail.json",
+   "key": "civil_eng_new_ft",
+   "yoy": false
+  },
+  "mhlw_occ_detail": {
+   "file": "mhlw_occ_detail.json",
+   "key": "care_ratio",
+   "yoy": false
+  },
+  "mic_cpi_services#carwash": {
+   "file": "mic_cpi_services.json",
+   "key": "carwash",
+   "yoy": false
+  },
+  "mic_cpi_services#juku": {
+   "file": "mic_cpi_services.json",
+   "key": "juku",
+   "yoy": false
+  },
+  "mic_cpi_services#juku_mid": {
+   "file": "mic_cpi_services.json",
+   "key": "juku_mid",
+   "yoy": false
+  },
+  "mic_cpi_services#karaoke": {
+   "file": "mic_cpi_services.json",
+   "key": "karaoke",
+   "yoy": false
+  },
+  "mic_cpi_services#photo": {
+   "file": "mic_cpi_services.json",
+   "key": "photo",
+   "yoy": false
+  },
+  "mic_cpi_services#pet_groom": {
+   "file": "mic_cpi_services.json",
+   "key": "pet_groom",
+   "yoy": false
+  },
+  "mic_cpi_services#barber": {
+   "file": "mic_cpi_services.json",
+   "key": "barber",
+   "yoy": false
+  },
+  "mic_cpi_services#funeral": {
+   "file": "mic_cpi_services.json",
+   "key": "funeral",
+   "yoy": false
+  },
+  "mic_cpi_services#kaigo": {
+   "file": "mic_cpi_services.json",
+   "key": "kaigo",
+   "yoy": false
+  },
+  "mic_cpi_services": {
+   "file": "mic_cpi_services.json",
+   "key": "carwash",
+   "yoy": false
+  },
+  "mic_kakei_city_food#fukuoka": {
+   "file": "mic_kakei_city_food.json",
+   "key": "fukuoka",
+   "yoy": false
+  },
+  "mic_kakei_city_food#okayama": {
+   "file": "mic_kakei_city_food.json",
+   "key": "okayama",
+   "yoy": false
+  },
+  "mic_kakei_city_food#kanazawa": {
+   "file": "mic_kakei_city_food.json",
+   "key": "kanazawa",
+   "yoy": false
+  },
+  "mic_kakei_city_food#fukui": {
+   "file": "mic_kakei_city_food.json",
+   "key": "fukui",
+   "yoy": false
+  },
+  "mic_kakei_city_food#niigata": {
+   "file": "mic_kakei_city_food.json",
+   "key": "niigata",
+   "yoy": false
+  },
+  "mic_kakei_city_food#maebashi": {
+   "file": "mic_kakei_city_food.json",
+   "key": "maebashi",
+   "yoy": false
+  },
+  "mic_kakei_city_food#shizuoka": {
+   "file": "mic_kakei_city_food.json",
+   "key": "shizuoka",
+   "yoy": false
+  },
+  "mic_kakei_city_food#hamamatsu": {
+   "file": "mic_kakei_city_food.json",
+   "key": "hamamatsu",
+   "yoy": false
+  },
+  "mic_kakei_city_food#gifu": {
+   "file": "mic_kakei_city_food.json",
+   "key": "gifu",
+   "yoy": false
+  },
+  "mic_kakei_city_food#yamagata": {
+   "file": "mic_kakei_city_food.json",
+   "key": "yamagata",
+   "yoy": false
+  },
+  "mic_kakei_city_food#sendai": {
+   "file": "mic_kakei_city_food.json",
+   "key": "sendai",
+   "yoy": false
+  },
+  "mic_kakei_city_food": {
+   "file": "mic_kakei_city_food.json",
+   "key": "fukuoka",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc#vet": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "vet",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc#barber": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "barber",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc#funeral": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "funeral",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc#grave": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "grave",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc#wedding": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "wedding",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc#photo": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "photo",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc#hoshu": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "hoshu",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc#car_maint": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "car_maint",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc#repair": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "repair",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc#kaigo": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "kaigo",
+   "yoy": false
+  },
+  "mic_kakei_lifesvc": {
+   "file": "mic_kakei_lifesvc.json",
+   "key": "vet",
+   "yoy": false
+  },
+  "mic_kakei_telecom#mobile": {
+   "file": "mic_kakei_telecom.json",
+   "key": "mobile",
+   "yoy": false
+  },
+  "mic_kakei_telecom#internet": {
+   "file": "mic_kakei_telecom.json",
+   "key": "internet",
+   "yoy": false
+  },
+  "mic_kakei_telecom": {
+   "file": "mic_kakei_telecom.json",
+   "key": "mobile",
+   "yoy": false
+  },
+  "mic_lfs_employment_hours#employees": {
+   "file": "mic_lfs_employment_hours.json",
+   "key": "employees",
+   "yoy": false
+  },
+  "mic_lfs_employment_hours#hours": {
+   "file": "mic_lfs_employment_hours.json",
+   "key": "hours",
+   "yoy": false
+  },
+  "mic_lfs_employment_hours": {
+   "file": "mic_lfs_employment_hours.json",
+   "key": "employees",
+   "yoy": false
+  },
+  "mic_net_digital#soft": {
+   "file": "mic_net_digital.json",
+   "key": "soft",
+   "yoy": false
+  },
+  "mic_net_digital#ebook": {
+   "file": "mic_net_digital.json",
+   "key": "ebook",
+   "yoy": false
+  },
+  "mic_net_digital#dl": {
+   "file": "mic_net_digital.json",
+   "key": "dl",
+   "yoy": false
+  },
+  "mic_net_digital#ticket": {
+   "file": "mic_net_digital.json",
+   "key": "ticket",
+   "yoy": false
+  },
+  "mic_net_digital": {
+   "file": "mic_net_digital.json",
+   "key": "soft",
+   "yoy": false
+  },
+  "mic_net_shopping_items#travel": {
+   "file": "mic_net_shopping_items.json",
+   "key": "travel",
+   "yoy": false
+  },
+  "mic_net_shopping_items#cosme": {
+   "file": "mic_net_shopping_items.json",
+   "key": "cosme",
+   "yoy": false
+  },
+  "mic_net_shopping_items#food": {
+   "file": "mic_net_shopping_items.json",
+   "key": "food",
+   "yoy": false
+  },
+  "mic_net_shopping_items": {
+   "file": "mic_net_shopping_items.json",
+   "key": "travel",
+   "yoy": false
+  },
+  "mic_service_bizsvc#rental": {
+   "file": "mic_service_bizsvc.json",
+   "key": "rental",
+   "yoy": false
+  },
+  "mic_service_bizsvc#professional": {
+   "file": "mic_service_bizsvc.json",
+   "key": "professional",
+   "yoy": false
+  },
+  "mic_service_bizsvc#health": {
+   "file": "mic_service_bizsvc.json",
+   "key": "health",
+   "yoy": false
+  },
+  "mic_service_bizsvc#waste": {
+   "file": "mic_service_bizsvc.json",
+   "key": "waste",
+   "yoy": false
+  },
+  "mic_service_bizsvc#repair": {
+   "file": "mic_service_bizsvc.json",
+   "key": "repair",
+   "yoy": false
+  },
+  "mic_service_bizsvc#other_biz": {
+   "file": "mic_service_bizsvc.json",
+   "key": "other_biz",
+   "yoy": false
+  },
+  "mic_service_bizsvc": {
+   "file": "mic_service_bizsvc.json",
+   "key": "rental",
+   "yoy": false
+  },
+  "mic_service_industry_detail#bus": {
+   "file": "mic_service_industry_detail.json",
+   "key": "bus",
+   "yoy": false
+  },
+  "mic_service_industry_detail#air": {
+   "file": "mic_service_industry_detail.json",
+   "key": "air",
+   "yoy": false
+  },
+  "mic_service_industry_detail#re_rent": {
+   "file": "mic_service_industry_detail.json",
+   "key": "re_rent",
+   "yoy": false
+  },
+  "mic_service_industry_detail#rental": {
+   "file": "mic_service_industry_detail.json",
+   "key": "rental",
+   "yoy": false
+  },
+  "mic_service_industry_detail#prof": {
+   "file": "mic_service_industry_detail.json",
+   "key": "prof",
+   "yoy": false
+  },
+  "mic_service_industry_detail#biz_other": {
+   "file": "mic_service_industry_detail.json",
+   "key": "biz_other",
+   "yoy": false
+  },
+  "mic_service_industry_detail#medical": {
+   "file": "mic_service_industry_detail.json",
+   "key": "medical",
+   "yoy": false
+  },
+  "mic_service_industry_detail#juku": {
+   "file": "mic_service_industry_detail.json",
+   "key": "juku",
+   "yoy": false
+  },
+  "mic_service_industry_detail": {
+   "file": "mic_service_industry_detail.json",
+   "key": "bus",
+   "yoy": false
+  },
+  "mic_service_life#welfare": {
+   "file": "mic_service_life.json",
+   "key": "welfare",
+   "yoy": false
+  },
+  "mic_service_life#carservice": {
+   "file": "mic_service_life.json",
+   "key": "carservice",
+   "yoy": false
+  },
+  "mic_service_life#realestate": {
+   "file": "mic_service_life.json",
+   "key": "realestate",
+   "yoy": false
+  },
+  "mic_service_life": {
+   "file": "mic_service_life.json",
+   "key": "welfare",
+   "yoy": false
+  },
+  "mic_service_prof#video": {
+   "file": "mic_service_prof.json",
+   "key": "video",
+   "yoy": false
+  },
+  "mic_service_prof#prof": {
+   "file": "mic_service_prof.json",
+   "key": "prof",
+   "yoy": false
+  },
+  "mic_service_prof#staff": {
+   "file": "mic_service_prof.json",
+   "key": "staff",
+   "yoy": false
+  },
+  "mic_service_prof": {
+   "file": "mic_service_prof.json",
+   "key": "video",
+   "yoy": false
+  },
+  "mic_service_prof_hr#tech": {
+   "file": "mic_service_prof_hr.json",
+   "key": "tech",
+   "yoy": false
+  },
+  "mic_service_prof_hr#edu_vocational": {
+   "file": "mic_service_prof_hr.json",
+   "key": "edu_vocational",
+   "yoy": false
+  },
+  "mic_service_prof_hr#hr": {
+   "file": "mic_service_prof_hr.json",
+   "key": "hr",
+   "yoy": false
+  },
+  "mic_service_prof_hr": {
+   "file": "mic_service_prof_hr.json",
+   "key": "tech",
+   "yoy": false
+  },
+  "miki_office_ward#chuo_vac": {
+   "file": "miki_office_ward.json",
+   "key": "chuo_vac",
+   "yoy": false
+  },
+  "miki_office_ward#chuo_rent": {
+   "file": "miki_office_ward.json",
+   "key": "chuo_rent",
+   "yoy": false
+  },
+  "miki_office_ward#exist_vac": {
+   "file": "miki_office_ward.json",
+   "key": "exist_vac",
+   "yoy": false
+  },
+  "miki_office_ward#new_vac": {
+   "file": "miki_office_ward.json",
+   "key": "new_vac",
+   "yoy": false
+  },
+  "miki_office_ward": {
+   "file": "miki_office_ward.json",
+   "key": "chuo_vac",
+   "yoy": false
+  },
+  "mlit_bizhotel_occ_pref#tokyo": {
+   "file": "mlit_bizhotel_occ_pref.json",
+   "key": "tokyo",
+   "yoy": false
+  },
+  "mlit_bizhotel_occ_pref#osaka": {
+   "file": "mlit_bizhotel_occ_pref.json",
+   "key": "osaka",
+   "yoy": false
+  },
+  "mlit_bizhotel_occ_pref#aichi": {
+   "file": "mlit_bizhotel_occ_pref.json",
+   "key": "aichi",
+   "yoy": false
+  },
+  "mlit_bizhotel_occ_pref#shizuoka": {
+   "file": "mlit_bizhotel_occ_pref.json",
+   "key": "shizuoka",
+   "yoy": false
+  },
+  "mlit_bizhotel_occ_pref": {
+   "file": "mlit_bizhotel_occ_pref.json",
+   "key": "tokyo",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#total": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p01": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p01",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p02": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p02",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p03": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p03",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p04": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p04",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p05": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p05",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p06": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p06",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p07": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p07",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p08": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p08",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p09": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p09",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p10": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p10",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p11": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p11",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p12": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p12",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p13": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p13",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p14": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p14",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p15": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p15",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p16": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p16",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p17": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p17",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p18": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p18",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p19": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p19",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p20": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p20",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p21": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p21",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p22": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p22",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p23": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p23",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p24": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p24",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p25": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p25",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p26": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p26",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p27": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p27",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p28": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p28",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p29": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p29",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p30": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p30",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p31": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p31",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p32": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p32",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p33": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p33",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p34": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p34",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p35": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p35",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p36": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p36",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p37": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p37",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p38": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p38",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p39": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p39",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p40": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p40",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p41": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p41",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p42": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p42",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p43": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p43",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p44": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p44",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p45": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p45",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p46": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p46",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref#p47": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "p47",
+   "yoy": false
+  },
+  "mlit_hotel_guests_pref": {
+   "file": "mlit_hotel_guests_pref.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mlit_housing_starts_rental#rental": {
+   "file": "mlit_housing_starts_rental.json",
+   "key": "rental",
+   "yoy": false
+  },
+  "mlit_housing_starts_rental": {
+   "file": "mlit_housing_starts_rental.json",
+   "key": "rental",
+   "yoy": false
+  },
+  "mlit_rail_kanto#total": {
+   "file": "mlit_rail_kanto.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mlit_rail_kanto": {
+   "file": "mlit_rail_kanto.json",
+   "key": "total",
+   "yoy": false
+  },
+  "mlit_starts_structure#s": {
+   "file": "mlit_starts_structure.json",
+   "key": "s",
+   "yoy": false
+  },
+  "mlit_starts_structure#rc": {
+   "file": "mlit_starts_structure.json",
+   "key": "rc",
+   "yoy": false
+  },
+  "mlit_starts_structure#warehouse": {
+   "file": "mlit_starts_structure.json",
+   "key": "warehouse",
+   "yoy": false
+  },
+  "mlit_starts_structure": {
+   "file": "mlit_starts_structure.json",
+   "key": "s",
+   "yoy": false
+  },
+  "moj_company_registrations#setup": {
+   "file": "moj_company_registrations.json",
+   "key": "setup",
+   "yoy": false
+  },
+  "moj_company_registrations#merge": {
+   "file": "moj_company_registrations.json",
+   "key": "merge",
+   "yoy": false
+  },
+  "moj_company_registrations#diss": {
+   "file": "moj_company_registrations.json",
+   "key": "diss",
+   "yoy": false
+  },
+  "moj_company_registrations": {
+   "file": "moj_company_registrations.json",
+   "key": "setup",
+   "yoy": false
+  },
+  "moj_company_setsuritsu#total": {
+   "file": "moj_company_setsuritsu.json",
+   "key": "total",
+   "yoy": false
+  },
+  "moj_company_setsuritsu": {
+   "file": "moj_company_setsuritsu.json",
+   "key": "total",
+   "yoy": false
+  },
+  "px_bitcoin#usd": {
+   "file": "px_bitcoin.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "px_bitcoin": {
+   "file": "px_bitcoin.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "toushin_nav#total": {
+   "file": "toushin_nav.json",
+   "key": "total",
+   "yoy": false
+  },
+  "toushin_nav": {
+   "file": "toushin_nav.json",
+   "key": "total",
+   "yoy": false
+  },
+  "aisi_motorcycle#total": {
+   "file": "aisi_motorcycle.json",
+   "key": "total",
+   "yoy": false
+  },
+  "aisi_motorcycle": {
+   "file": "aisi_motorcycle.json",
+   "key": "total",
+   "yoy": false
+  },
+  "ares_jreit#acq": {
+   "file": "ares_jreit.json",
+   "key": "acq",
+   "yoy": false
+  },
+  "ares_jreit#aum": {
+   "file": "ares_jreit.json",
+   "key": "aum",
+   "yoy": false
+  },
+  "ares_jreit#mcap": {
+   "file": "ares_jreit.json",
+   "key": "mcap",
+   "yoy": false
+  },
+  "ares_jreit": {
+   "file": "ares_jreit.json",
+   "key": "acq",
+   "yoy": false
+  },
+  "boj_cgpi_steel_sheet#cold": {
+   "file": "boj_cgpi_steel_sheet.json",
+   "key": "cold",
+   "yoy": false
+  },
+  "boj_cgpi_steel_sheet#zinc": {
+   "file": "boj_cgpi_steel_sheet.json",
+   "key": "zinc",
+   "yoy": false
+  },
+  "boj_cgpi_steel_sheet": {
+   "file": "boj_cgpi_steel_sheet.json",
+   "key": "cold",
+   "yoy": false
+  },
+  "boj_sppi_freight#road": {
+   "file": "boj_sppi_freight.json",
+   "key": "road",
+   "yoy": false
+  },
+  "boj_sppi_freight#warehouse": {
+   "file": "boj_sppi_freight.json",
+   "key": "warehouse",
+   "yoy": false
+  },
+  "boj_sppi_freight": {
+   "file": "boj_sppi_freight.json",
+   "key": "road",
+   "yoy": false
+  },
+  "cao_orders_demander_detail#defense_sa": {
+   "file": "cao_orders_demander_detail.json",
+   "key": "defense_sa",
+   "yoy": false
+  },
+  "cao_orders_demander_detail#local_gov_sa": {
+   "file": "cao_orders_demander_detail.json",
+   "key": "local_gov_sa",
+   "yoy": false
+  },
+  "cao_orders_demander_detail#finance_sa": {
+   "file": "cao_orders_demander_detail.json",
+   "key": "finance_sa",
+   "yoy": false
+  },
+  "cao_orders_demander_detail": {
+   "file": "cao_orders_demander_detail.json",
+   "key": "defense_sa",
+   "yoy": false
+  },
+  "cao_orders_heavy_power#heavy": {
+   "file": "cao_orders_heavy_power.json",
+   "key": "heavy",
+   "yoy": false
+  },
+  "cao_orders_heavy_power#power_sa": {
+   "file": "cao_orders_heavy_power.json",
+   "key": "power_sa",
+   "yoy": false
+  },
+  "cao_orders_heavy_power": {
+   "file": "cao_orders_heavy_power.json",
+   "key": "heavy",
+   "yoy": false
+  },
+  "cema_shipments#domestic": {
+   "file": "cema_shipments.json",
+   "key": "domestic",
+   "yoy": false
+  },
+  "cema_shipments#export": {
+   "file": "cema_shipments.json",
+   "key": "export",
+   "yoy": false
+  },
+  "cema_shipments#total": {
+   "file": "cema_shipments.json",
+   "key": "total",
+   "yoy": false
+  },
+  "cema_shipments": {
+   "file": "cema_shipments.json",
+   "key": "domestic",
+   "yoy": false
+  },
+  "de_machinery_orders#volume_sa": {
+   "file": "de_machinery_orders.json",
+   "key": "volume_sa",
+   "yoy": false
+  },
+  "de_machinery_orders": {
+   "file": "de_machinery_orders.json",
+   "key": "volume_sa",
+   "yoy": false
+  },
+  "ejcs_maebarai_hosho#count": {
+   "file": "ejcs_maebarai_hosho.json",
+   "key": "count",
+   "yoy": false
+  },
+  "ejcs_maebarai_hosho#amount": {
+   "file": "ejcs_maebarai_hosho.json",
+   "key": "amount",
+   "yoy": false
+  },
+  "ejcs_maebarai_hosho": {
+   "file": "ejcs_maebarai_hosho.json",
+   "key": "count",
+   "yoy": false
+  },
+  "in_siam_2w_domestic#total": {
+   "file": "in_siam_2w_domestic.json",
+   "key": "total",
+   "yoy": false
+  },
+  "in_siam_2w_domestic": {
+   "file": "in_siam_2w_domestic.json",
+   "key": "total",
+   "yoy": false
+  },
+  "jcma_densen#kensetsu": {
+   "file": "jcma_densen.json",
+   "key": "kensetsu",
+   "yoy": false
+  },
+  "jcma_densen#total": {
+   "file": "jcma_densen.json",
+   "key": "total",
+   "yoy": false
+  },
+  "jcma_densen": {
+   "file": "jcma_densen.json",
+   "key": "kensetsu",
+   "yoy": false
+  },
+  "jcsc_sc_sales#existing": {
+   "file": "jcsc_sc_sales.json",
+   "key": "existing",
+   "yoy": false
+  },
+  "jcsc_sc_sales": {
+   "file": "jcsc_sc_sales.json",
+   "key": "existing",
+   "yoy": false
+  },
+  "jdsa_dept_sales#tokyo": {
+   "file": "jdsa_dept_sales.json",
+   "key": "tokyo",
+   "yoy": false
+  },
+  "jdsa_dept_sales#chiku": {
+   "file": "jdsa_dept_sales.json",
+   "key": "chiku",
+   "yoy": false
+  },
+  "jdsa_dept_sales#kyushu": {
+   "file": "jdsa_dept_sales.json",
+   "key": "kyushu",
+   "yoy": false
+  },
+  "jdsa_dept_sales#womens": {
+   "file": "jdsa_dept_sales.json",
+   "key": "womens",
+   "yoy": false
+  },
+  "jdsa_dept_sales": {
+   "file": "jdsa_dept_sales.json",
+   "key": "tokyo",
+   "yoy": false
+  },
+  "jepx_spot#system": {
+   "file": "jepx_spot.json",
+   "key": "system",
+   "yoy": false
+  },
+  "jepx_spot#hokkaido": {
+   "file": "jepx_spot.json",
+   "key": "hokkaido",
+   "yoy": false
+  },
+  "jepx_spot#tohoku": {
+   "file": "jepx_spot.json",
+   "key": "tohoku",
+   "yoy": false
+  },
+  "jepx_spot#tokyo": {
+   "file": "jepx_spot.json",
+   "key": "tokyo",
+   "yoy": false
+  },
+  "jepx_spot#chubu": {
+   "file": "jepx_spot.json",
+   "key": "chubu",
+   "yoy": false
+  },
+  "jepx_spot#hokuriku": {
+   "file": "jepx_spot.json",
+   "key": "hokuriku",
+   "yoy": false
+  },
+  "jepx_spot#kansai": {
+   "file": "jepx_spot.json",
+   "key": "kansai",
+   "yoy": false
+  },
+  "jepx_spot#chugoku": {
+   "file": "jepx_spot.json",
+   "key": "chugoku",
+   "yoy": false
+  },
+  "jepx_spot#shikoku": {
+   "file": "jepx_spot.json",
+   "key": "shikoku",
+   "yoy": false
+  },
+  "jepx_spot#kyushu": {
+   "file": "jepx_spot.json",
+   "key": "kyushu",
+   "yoy": false
+  },
+  "jepx_spot": {
+   "file": "jepx_spot.json",
+   "key": "system",
+   "yoy": false
+  },
+  "jfc_sme_keikyo#sales_di": {
+   "file": "jfc_sme_keikyo.json",
+   "key": "sales_di",
+   "yoy": false
+  },
+  "jfc_sme_keikyo#sales_outlook_di": {
+   "file": "jfc_sme_keikyo.json",
+   "key": "sales_outlook_di",
+   "yoy": false
+  },
+  "jfc_sme_keikyo": {
+   "file": "jfc_sme_keikyo.json",
+   "key": "sales_di",
+   "yoy": false
+  },
+  "jf_dining_types#ff_western": {
+   "file": "jf_dining_types.json",
+   "key": "ff_western",
+   "yoy": false
+  },
+  "jf_dining_types#ff_japanese": {
+   "file": "jf_dining_types.json",
+   "key": "ff_japanese",
+   "yoy": false
+  },
+  "jf_dining_types": {
+   "file": "jf_dining_types.json",
+   "key": "ff_western",
+   "yoy": false
+  },
+  "jma_quake#shindo1": {
+   "file": "jma_quake.json",
+   "key": "shindo1",
+   "yoy": false
+  },
+  "jma_quake#shindo4": {
+   "file": "jma_quake.json",
+   "key": "shindo4",
+   "yoy": false
+  },
+  "jma_quake": {
+   "file": "jma_quake.json",
+   "key": "shindo1",
+   "yoy": false
+  },
+  "jma_weather_extra#sapporo_snowdepth": {
+   "file": "jma_weather_extra.json",
+   "key": "sapporo_snowdepth",
+   "yoy": false
+  },
+  "jma_weather_extra#sapporo_precip": {
+   "file": "jma_weather_extra.json",
+   "key": "sapporo_precip",
+   "yoy": false
+  },
+  "jma_weather_extra#sendai_snowdepth": {
+   "file": "jma_weather_extra.json",
+   "key": "sendai_snowdepth",
+   "yoy": false
+  },
+  "jma_weather_extra#niigata_snowdepth": {
+   "file": "jma_weather_extra.json",
+   "key": "niigata_snowdepth",
+   "yoy": false
+  },
+  "jma_weather_extra#tokyo_raindays": {
+   "file": "jma_weather_extra.json",
+   "key": "tokyo_raindays",
+   "yoy": false
+  },
+  "jma_weather_extra#tokyo_sun": {
+   "file": "jma_weather_extra.json",
+   "key": "tokyo_sun",
+   "yoy": false
+  },
+  "jma_weather_extra#kumamoto_precip": {
+   "file": "jma_weather_extra.json",
+   "key": "kumamoto_precip",
+   "yoy": false
+  },
+  "jma_weather_extra#kumamoto_raindays": {
+   "file": "jma_weather_extra.json",
+   "key": "kumamoto_raindays",
+   "yoy": false
+  },
+  "jma_weather_extra": {
+   "file": "jma_weather_extra.json",
+   "key": "sapporo_snowdepth",
+   "yoy": false
+  },
+  "jma_weather_heat#tokyo_anom": {
+   "file": "jma_weather_heat.json",
+   "key": "tokyo_anom",
+   "yoy": false
+  },
+  "jma_weather_heat#osaka_anom": {
+   "file": "jma_weather_heat.json",
+   "key": "osaka_anom",
+   "yoy": false
+  },
+  "jma_weather_heat#tokyo_hot35": {
+   "file": "jma_weather_heat.json",
+   "key": "tokyo_hot35",
+   "yoy": false
+  },
+  "jma_weather_heat#osaka_hot35": {
+   "file": "jma_weather_heat.json",
+   "key": "osaka_hot35",
+   "yoy": false
+  },
+  "jma_weather_heat#osaka_raindays": {
+   "file": "jma_weather_heat.json",
+   "key": "osaka_raindays",
+   "yoy": false
+  },
+  "jma_weather_heat": {
+   "file": "jma_weather_heat.json",
+   "key": "tokyo_anom",
+   "yoy": false
+  },
+  "jma_weather_monthly#tokyo_temp": {
+   "file": "jma_weather_monthly.json",
+   "key": "tokyo_temp",
+   "yoy": false
+  },
+  "jma_weather_monthly#osaka_temp": {
+   "file": "jma_weather_monthly.json",
+   "key": "osaka_temp",
+   "yoy": false
+  },
+  "jma_weather_monthly#sapporo_temp": {
+   "file": "jma_weather_monthly.json",
+   "key": "sapporo_temp",
+   "yoy": false
+  },
+  "jma_weather_monthly#sendai_temp": {
+   "file": "jma_weather_monthly.json",
+   "key": "sendai_temp",
+   "yoy": false
+  },
+  "jma_weather_monthly#niigata_temp": {
+   "file": "jma_weather_monthly.json",
+   "key": "niigata_temp",
+   "yoy": false
+  },
+  "jma_weather_monthly#niigata_tmax": {
+   "file": "jma_weather_monthly.json",
+   "key": "niigata_tmax",
+   "yoy": false
+  },
+  "jma_weather_monthly#tokyo_prec": {
+   "file": "jma_weather_monthly.json",
+   "key": "tokyo_prec",
+   "yoy": false
+  },
+  "jma_weather_monthly#osaka_prec": {
+   "file": "jma_weather_monthly.json",
+   "key": "osaka_prec",
+   "yoy": false
+  },
+  "jma_weather_monthly#sapporo_snow": {
+   "file": "jma_weather_monthly.json",
+   "key": "sapporo_snow",
+   "yoy": false
+  },
+  "jma_weather_monthly#sendai_snow": {
+   "file": "jma_weather_monthly.json",
+   "key": "sendai_snow",
+   "yoy": false
+  },
+  "jma_weather_monthly#niigata_snow": {
+   "file": "jma_weather_monthly.json",
+   "key": "niigata_snow",
+   "yoy": false
+  },
+  "jma_weather_monthly": {
+   "file": "jma_weather_monthly.json",
+   "key": "tokyo_temp",
+   "yoy": false
+  },
+  "jmtba_orders#total": {
+   "file": "jmtba_orders.json",
+   "key": "total",
+   "yoy": false
+  },
+  "jmtba_orders#domestic": {
+   "file": "jmtba_orders.json",
+   "key": "domestic",
+   "yoy": false
+  },
+  "jmtba_orders#foreign": {
+   "file": "jmtba_orders.json",
+   "key": "foreign",
+   "yoy": false
+  },
+  "jmtba_orders": {
+   "file": "jmtba_orders.json",
+   "key": "total",
+   "yoy": false
+  },
+  "jnto_inbound_kr_tw#kr": {
+   "file": "jnto_inbound_kr_tw.json",
+   "key": "kr",
+   "yoy": false
+  },
+  "jnto_inbound_kr_tw#tw": {
+   "file": "jnto_inbound_kr_tw.json",
+   "key": "tw",
+   "yoy": false
+  },
+  "jnto_inbound_kr_tw": {
+   "file": "jnto_inbound_kr_tw.json",
+   "key": "kr",
+   "yoy": false
+  },
+  "jnto_inbound_mix#us": {
+   "file": "jnto_inbound_mix.json",
+   "key": "us",
+   "yoy": false
+  },
+  "jnto_inbound_mix#us_tw": {
+   "file": "jnto_inbound_mix.json",
+   "key": "us_tw",
+   "yoy": false
+  },
+  "jnto_inbound_mix#kr_tw": {
+   "file": "jnto_inbound_mix.json",
+   "key": "kr_tw",
+   "yoy": false
+  },
+  "jnto_inbound_mix#ex_cn": {
+   "file": "jnto_inbound_mix.json",
+   "key": "ex_cn",
+   "yoy": false
+  },
+  "jnto_inbound_mix": {
+   "file": "jnto_inbound_mix.json",
+   "key": "us",
+   "yoy": false
+  },
+  "jnto_inbound_tw#tw": {
+   "file": "jnto_inbound_tw.json",
+   "key": "tw",
+   "yoy": false
+  },
+  "jnto_inbound_tw#hk": {
+   "file": "jnto_inbound_tw.json",
+   "key": "hk",
+   "yoy": false
+  },
+  "jnto_inbound_tw": {
+   "file": "jnto_inbound_tw.json",
+   "key": "tw",
+   "yoy": false
+  },
+  "jp_new_car_sales#reg_pc": {
+   "file": "jp_new_car_sales.json",
+   "key": "reg_pc",
+   "yoy": false
+  },
+  "jp_new_car_sales#kei_pc": {
+   "file": "jp_new_car_sales.json",
+   "key": "kei_pc",
+   "yoy": false
+  },
+  "jp_new_car_sales#total_pc": {
+   "file": "jp_new_car_sales.json",
+   "key": "total_pc",
+   "yoy": false
+  },
+  "jp_new_car_sales": {
+   "file": "jp_new_car_sales.json",
+   "key": "reg_pc",
+   "yoy": false
+  },
+  "jraia_pac#pac_dom": {
+   "file": "jraia_pac.json",
+   "key": "pac_dom",
+   "yoy": false
+  },
+  "jraia_pac": {
+   "file": "jraia_pac.json",
+   "key": "pac_dom",
+   "yoy": false
+  },
+  "kanko_travel_agency#total": {
+   "file": "kanko_travel_agency.json",
+   "key": "total",
+   "yoy": false
+  },
+  "kanko_travel_agency#overseas": {
+   "file": "kanko_travel_agency.json",
+   "key": "overseas",
+   "yoy": false
+  },
+  "kanko_travel_agency#inbound": {
+   "file": "kanko_travel_agency.json",
+   "key": "inbound",
+   "yoy": false
+  },
+  "kanko_travel_agency#domestic": {
+   "file": "kanko_travel_agency.json",
+   "key": "domestic",
+   "yoy": false
+  },
+  "kanko_travel_agency": {
+   "file": "kanko_travel_agency.json",
+   "key": "total",
+   "yoy": false
+  },
+  "lease_kishu#civil": {
+   "file": "lease_kishu.json",
+   "key": "civil",
+   "yoy": false
+  },
+  "lease_kishu#civil_cnt": {
+   "file": "lease_kishu.json",
+   "key": "civil_cnt",
+   "yoy": false
+  },
+  "lease_kishu#total": {
+   "file": "lease_kishu.json",
+   "key": "total",
+   "yoy": false
+  },
+  "lease_kishu": {
+   "file": "lease_kishu.json",
+   "key": "civil",
+   "yoy": false
+  },
+  "meti_carbide_tools#sales_value": {
+   "file": "meti_carbide_tools.json",
+   "key": "sales_value",
+   "yoy": false
+  },
+  "meti_carbide_tools#sales_qty": {
+   "file": "meti_carbide_tools.json",
+   "key": "sales_qty",
+   "yoy": false
+  },
+  "meti_carbide_tools#unit_price": {
+   "file": "meti_carbide_tools.json",
+   "key": "unit_price",
+   "yoy": false
+  },
+  "meti_carbide_tools": {
+   "file": "meti_carbide_tools.json",
+   "key": "sales_value",
+   "yoy": false
+  },
+  "meti_drug_dispensing#dispensing": {
+   "file": "meti_drug_dispensing.json",
+   "key": "dispensing",
+   "yoy": false
+  },
+  "meti_drug_dispensing": {
+   "file": "meti_drug_dispensing.json",
+   "key": "dispensing",
+   "yoy": false
+  },
+  "meti_hc_items#diy": {
+   "file": "meti_hc_items.json",
+   "key": "diy",
+   "yoy": false
+  },
+  "meti_hc_items#garden": {
+   "file": "meti_hc_items.json",
+   "key": "garden",
+   "yoy": false
+  },
+  "meti_hc_items": {
+   "file": "meti_hc_items.json",
+   "key": "diy",
+   "yoy": false
+  },
+  "meti_nonstore_retail#sales": {
+   "file": "meti_nonstore_retail.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "meti_nonstore_retail#yoy": {
+   "file": "meti_nonstore_retail.json",
+   "key": "yoy",
+   "yoy": false
+  },
+  "meti_nonstore_retail": {
+   "file": "meti_nonstore_retail.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "meti_prod_aircon#units": {
+   "file": "meti_prod_aircon.json",
+   "key": "units",
+   "yoy": false
+  },
+  "meti_prod_aircon": {
+   "file": "meti_prod_aircon.json",
+   "key": "units",
+   "yoy": false
+  },
+  "meti_tire_pc#qty": {
+   "file": "meti_tire_pc.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "meti_tire_pc#yoy": {
+   "file": "meti_tire_pc.json",
+   "key": "yoy",
+   "yoy": false
+  },
+  "meti_tire_pc": {
+   "file": "meti_tire_pc.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "mhlw_kaigo_monthly#tokutei_n": {
+   "file": "mhlw_kaigo_monthly.json",
+   "key": "tokutei_n",
+   "yoy": false
+  },
+  "mhlw_kaigo_monthly#tokutei_cost": {
+   "file": "mhlw_kaigo_monthly.json",
+   "key": "tokutei_cost",
+   "yoy": false
+  },
+  "mhlw_kaigo_monthly#tokutei_per": {
+   "file": "mhlw_kaigo_monthly.json",
+   "key": "tokutei_per",
+   "yoy": false
+  },
+  "mhlw_kaigo_monthly#roken_n": {
+   "file": "mhlw_kaigo_monthly.json",
+   "key": "roken_n",
+   "yoy": false
+  },
+  "mhlw_kaigo_monthly#iryoin_n": {
+   "file": "mhlw_kaigo_monthly.json",
+   "key": "iryoin_n",
+   "yoy": false
+  },
+  "mhlw_kaigo_monthly#jigyosho_total": {
+   "file": "mhlw_kaigo_monthly.json",
+   "key": "jigyosho_total",
+   "yoy": false
+  },
+  "mhlw_kaigo_monthly#jigyosho_houmon": {
+   "file": "mhlw_kaigo_monthly.json",
+   "key": "jigyosho_houmon",
+   "yoy": false
+  },
+  "mhlw_kaigo_monthly#jigyosho_tsusho": {
+   "file": "mhlw_kaigo_monthly.json",
+   "key": "jigyosho_tsusho",
+   "yoy": false
+  },
+  "mhlw_kaigo_monthly": {
+   "file": "mhlw_kaigo_monthly.json",
+   "key": "tokutei_n",
+   "yoy": false
+  },
+  "mhlw_koyo_shutoku#general": {
+   "file": "mhlw_koyo_shutoku.json",
+   "key": "general",
+   "yoy": false
+  },
+  "mhlw_koyo_shutoku": {
+   "file": "mhlw_koyo_shutoku.json",
+   "key": "general",
+   "yoy": false
+  },
+  "mhlw_new_openings_occ2#sales": {
+   "file": "mhlw_new_openings_occ2.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "mhlw_new_openings_occ2#prod": {
+   "file": "mhlw_new_openings_occ2.json",
+   "key": "prod",
+   "yoy": false
+  },
+  "mhlw_new_openings_occ2#ucp": {
+   "file": "mhlw_new_openings_occ2.json",
+   "key": "ucp",
+   "yoy": false
+  },
+  "mhlw_new_openings_occ2": {
+   "file": "mhlw_new_openings_occ2.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "mhlw_occ_care_civil#care_new": {
+   "file": "mhlw_occ_care_civil.json",
+   "key": "care_new",
+   "yoy": false
+  },
+  "mhlw_occ_care_civil#care_svc_new": {
+   "file": "mhlw_occ_care_civil.json",
+   "key": "care_svc_new",
+   "yoy": false
+  },
+  "mhlw_occ_care_civil#welfare_new": {
+   "file": "mhlw_occ_care_civil.json",
+   "key": "welfare_new",
+   "yoy": false
+  },
+  "mhlw_occ_care_civil#civil_ratio": {
+   "file": "mhlw_occ_care_civil.json",
+   "key": "civil_ratio",
+   "yoy": false
+  },
+  "mhlw_occ_care_civil": {
+   "file": "mhlw_occ_care_civil.json",
+   "key": "care_new",
+   "yoy": false
+  },
+  "mic_cpi_adult_diaper#index": {
+   "file": "mic_cpi_adult_diaper.json",
+   "key": "index",
+   "yoy": false
+  },
+  "mic_cpi_adult_diaper": {
+   "file": "mic_cpi_adult_diaper.json",
+   "key": "index",
+   "yoy": false
+  },
+  "mic_cpi_airfare#domestic": {
+   "file": "mic_cpi_airfare.json",
+   "key": "domestic",
+   "yoy": false
+  },
+  "mic_cpi_airfare": {
+   "file": "mic_cpi_airfare.json",
+   "key": "domestic",
+   "yoy": false
+  },
+  "mic_cpi_lodging#lodging": {
+   "file": "mic_cpi_lodging.json",
+   "key": "lodging",
+   "yoy": false
+  },
+  "mic_cpi_lodging": {
+   "file": "mic_cpi_lodging.json",
+   "key": "lodging",
+   "yoy": false
+  },
+  "mic_cpi_propane#nat": {
+   "file": "mic_cpi_propane.json",
+   "key": "nat",
+   "yoy": false
+  },
+  "mic_cpi_propane#shizuoka_gas": {
+   "file": "mic_cpi_propane.json",
+   "key": "shizuoka_gas",
+   "yoy": false
+  },
+  "mic_cpi_propane#shizuoka_price": {
+   "file": "mic_cpi_propane.json",
+   "key": "shizuoka_price",
+   "yoy": false
+  },
+  "mic_cpi_propane": {
+   "file": "mic_cpi_propane.json",
+   "key": "nat",
+   "yoy": false
+  },
+  "mic_cpi_rent_mobile#rent_national": {
+   "file": "mic_cpi_rent_mobile.json",
+   "key": "rent_national",
+   "yoy": false
+  },
+  "mic_cpi_rent_mobile#rent_tokyo": {
+   "file": "mic_cpi_rent_mobile.json",
+   "key": "rent_tokyo",
+   "yoy": false
+  },
+  "mic_cpi_rent_mobile#yachin_osaka": {
+   "file": "mic_cpi_rent_mobile.json",
+   "key": "yachin_osaka",
+   "yoy": false
+  },
+  "mic_cpi_rent_mobile#mobile": {
+   "file": "mic_cpi_rent_mobile.json",
+   "key": "mobile",
+   "yoy": false
+  },
+  "mic_cpi_rent_mobile": {
+   "file": "mic_cpi_rent_mobile.json",
+   "key": "rent_national",
+   "yoy": false
+  },
+  "mic_cpi_rice_fish#rice": {
+   "file": "mic_cpi_rice_fish.json",
+   "key": "rice",
+   "yoy": false
+  },
+  "mic_cpi_rice_fish#fish": {
+   "file": "mic_cpi_rice_fish.json",
+   "key": "fish",
+   "yoy": false
+  },
+  "mic_cpi_rice_fish": {
+   "file": "mic_cpi_rice_fish.json",
+   "key": "rice",
+   "yoy": false
+  },
+  "mic_kakei_city_eatout#tokyo_3m": {
+   "file": "mic_kakei_city_eatout.json",
+   "key": "tokyo_3m",
+   "yoy": false
+  },
+  "mic_kakei_city_eatout#nagoya_3m": {
+   "file": "mic_kakei_city_eatout.json",
+   "key": "nagoya_3m",
+   "yoy": false
+  },
+  "mic_kakei_city_eatout#sendai_3m": {
+   "file": "mic_kakei_city_eatout.json",
+   "key": "sendai_3m",
+   "yoy": false
+  },
+  "mic_kakei_city_eatout#saitama_gen_3m": {
+   "file": "mic_kakei_city_eatout.json",
+   "key": "saitama_gen_3m",
+   "yoy": false
+  },
+  "mic_kakei_city_eatout#tokyo": {
+   "file": "mic_kakei_city_eatout.json",
+   "key": "tokyo",
+   "yoy": false
+  },
+  "mic_kakei_city_eatout#nagoya": {
+   "file": "mic_kakei_city_eatout.json",
+   "key": "nagoya",
+   "yoy": false
+  },
+  "mic_kakei_city_eatout#sendai": {
+   "file": "mic_kakei_city_eatout.json",
+   "key": "sendai",
+   "yoy": false
+  },
+  "mic_kakei_city_eatout#saitama_gen": {
+   "file": "mic_kakei_city_eatout.json",
+   "key": "saitama_gen",
+   "yoy": false
+  },
+  "mic_kakei_city_eatout": {
+   "file": "mic_kakei_city_eatout.json",
+   "key": "tokyo_3m",
+   "yoy": false
+  },
+  "mic_net_drug_health#drug": {
+   "file": "mic_net_drug_health.json",
+   "key": "drug",
+   "yoy": false
+  },
+  "mic_net_drug_health#health": {
+   "file": "mic_net_drug_health.json",
+   "key": "health",
+   "yoy": false
+  },
+  "mic_net_drug_health#drug_health": {
+   "file": "mic_net_drug_health.json",
+   "key": "drug_health",
+   "yoy": false
+  },
+  "mic_net_drug_health": {
+   "file": "mic_net_drug_health.json",
+   "key": "drug",
+   "yoy": false
+  },
+  "mlit_air_routes#intl_pax": {
+   "file": "mlit_air_routes.json",
+   "key": "intl_pax",
+   "yoy": false
+  },
+  "mlit_air_routes#dom_pax": {
+   "file": "mlit_air_routes.json",
+   "key": "dom_pax",
+   "yoy": false
+  },
+  "mlit_air_routes#hnd_cts": {
+   "file": "mlit_air_routes.json",
+   "key": "hnd_cts",
+   "yoy": false
+  },
+  "mlit_air_routes#hnd_fuk": {
+   "file": "mlit_air_routes.json",
+   "key": "hnd_fuk",
+   "yoy": false
+  },
+  "mlit_air_routes#hnd_oka": {
+   "file": "mlit_air_routes.json",
+   "key": "hnd_oka",
+   "yoy": false
+  },
+  "mlit_air_routes#hnd_itm": {
+   "file": "mlit_air_routes.json",
+   "key": "hnd_itm",
+   "yoy": false
+  },
+  "mlit_air_routes#hnd_ukb": {
+   "file": "mlit_air_routes.json",
+   "key": "hnd_ukb",
+   "yoy": false
+  },
+  "mlit_air_routes#hnd_kkj": {
+   "file": "mlit_air_routes.json",
+   "key": "hnd_kkj",
+   "yoy": false
+  },
+  "mlit_air_routes#hnd_dom_total": {
+   "file": "mlit_air_routes.json",
+   "key": "hnd_dom_total",
+   "yoy": false
+  },
+  "mlit_air_routes#ukb_dom_total": {
+   "file": "mlit_air_routes.json",
+   "key": "ukb_dom_total",
+   "yoy": false
+  },
+  "mlit_air_routes#kkj_dom_total": {
+   "file": "mlit_air_routes.json",
+   "key": "kkj_dom_total",
+   "yoy": false
+  },
+  "mlit_air_routes": {
+   "file": "mlit_air_routes.json",
+   "key": "intl_pax",
+   "yoy": false
+  },
+  "mlit_foreign_guests_pref#tokyo": {
+   "file": "mlit_foreign_guests_pref.json",
+   "key": "tokyo",
+   "yoy": false
+  },
+  "mlit_foreign_guests_pref#osaka": {
+   "file": "mlit_foreign_guests_pref.json",
+   "key": "osaka",
+   "yoy": false
+  },
+  "mlit_foreign_guests_pref#kyoto": {
+   "file": "mlit_foreign_guests_pref.json",
+   "key": "kyoto",
+   "yoy": false
+  },
+  "mlit_foreign_guests_pref#ishikawa": {
+   "file": "mlit_foreign_guests_pref.json",
+   "key": "ishikawa",
+   "yoy": false
+  },
+  "mlit_foreign_guests_pref": {
+   "file": "mlit_foreign_guests_pref.json",
+   "key": "tokyo",
+   "yoy": false
+  },
+  "mlit_guests_jp_foreign#japanese": {
+   "file": "mlit_guests_jp_foreign.json",
+   "key": "japanese",
+   "yoy": false
+  },
+  "mlit_guests_jp_foreign#foreign": {
+   "file": "mlit_guests_jp_foreign.json",
+   "key": "foreign",
+   "yoy": false
+  },
+  "mlit_guests_jp_foreign": {
+   "file": "mlit_guests_jp_foreign.json",
+   "key": "japanese",
+   "yoy": false
+  },
+  "mlit_hotel_occ_city_pref#tokyo_city": {
+   "file": "mlit_hotel_occ_city_pref.json",
+   "key": "tokyo_city",
+   "yoy": false
+  },
+  "mlit_hotel_occ_city_pref#osaka_city": {
+   "file": "mlit_hotel_occ_city_pref.json",
+   "key": "osaka_city",
+   "yoy": false
+  },
+  "mlit_hotel_occ_city_pref#kyoto_city": {
+   "file": "mlit_hotel_occ_city_pref.json",
+   "key": "kyoto_city",
+   "yoy": false
+  },
+  "mlit_hotel_occ_city_pref#kyoto_biz": {
+   "file": "mlit_hotel_occ_city_pref.json",
+   "key": "kyoto_biz",
+   "yoy": false
+  },
+  "mlit_hotel_occ_city_pref": {
+   "file": "mlit_hotel_occ_city_pref.json",
+   "key": "tokyo_city",
+   "yoy": false
+  },
+  "mlit_starts_nonres_ict#ict": {
+   "file": "mlit_starts_nonres_ict.json",
+   "key": "ict",
+   "yoy": false
+  },
+  "mlit_starts_nonres_ict#ict_12m": {
+   "file": "mlit_starts_nonres_ict.json",
+   "key": "ict_12m",
+   "yoy": false
+  },
+  "mlit_starts_nonres_ict": {
+   "file": "mlit_starts_nonres_ict.json",
+   "key": "ict",
+   "yoy": false
+  },
+  "moj_haneda_immigration#foreign_in": {
+   "file": "moj_haneda_immigration.json",
+   "key": "foreign_in",
+   "yoy": false
+  },
+  "moj_haneda_immigration#japanese_out": {
+   "file": "moj_haneda_immigration.json",
+   "key": "japanese_out",
+   "yoy": false
+  },
+  "moj_haneda_immigration#total": {
+   "file": "moj_haneda_immigration.json",
+   "key": "total",
+   "yoy": false
+  },
+  "moj_haneda_immigration": {
+   "file": "moj_haneda_immigration.json",
+   "key": "foreign_in",
+   "yoy": false
+  },
+  "nv_gaming_revenue#slot_win": {
+   "file": "nv_gaming_revenue.json",
+   "key": "slot_win",
+   "yoy": false
+  },
+  "nv_gaming_revenue#gaming_win": {
+   "file": "nv_gaming_revenue.json",
+   "key": "gaming_win",
+   "yoy": false
+  },
+  "nv_gaming_revenue": {
+   "file": "nv_gaming_revenue.json",
+   "key": "slot_win",
+   "yoy": false
+  },
+  "px_henryhub#usd": {
+   "file": "px_henryhub.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "px_henryhub": {
+   "file": "px_henryhub.json",
+   "key": "usd",
+   "yoy": false
+  },
+  "seaj_billings#billings_3mma": {
+   "file": "seaj_billings.json",
+   "key": "billings_3mma",
+   "yoy": false
+  },
+  "seaj_billings": {
+   "file": "seaj_billings.json",
+   "key": "billings_3mma",
+   "yoy": false
+  },
+  "soumu_mynumber_card#holding": {
+   "file": "soumu_mynumber_card.json",
+   "key": "holding",
+   "yoy": false
+  },
+  "soumu_mynumber_card#net_add": {
+   "file": "soumu_mynumber_card.json",
+   "key": "net_add",
+   "yoy": false
+  },
+  "soumu_mynumber_card": {
+   "file": "soumu_mynumber_card.json",
+   "key": "holding",
+   "yoy": false
+  },
+  "trade_ex_3818#px": {
+   "file": "trade_ex_3818.json",
+   "key": "px",
+   "yoy": false
+  },
+  "trade_ex_3818#qty": {
+   "file": "trade_ex_3818.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "trade_ex_3818": {
+   "file": "trade_ex_3818.json",
+   "key": "px",
+   "yoy": false
+  },
+  "trade_ex_847989#value": {
+   "file": "trade_ex_847989.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_847989": {
+   "file": "trade_ex_847989.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8901#value": {
+   "file": "trade_ex_8901.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_8901#gt": {
+   "file": "trade_ex_8901.json",
+   "key": "gt",
+   "yoy": false
+  },
+  "trade_ex_8901": {
+   "file": "trade_ex_8901.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_ex_903141#world": {
+   "file": "trade_ex_903141.json",
+   "key": "world",
+   "yoy": false
+  },
+  "trade_ex_903141#tw": {
+   "file": "trade_ex_903141.json",
+   "key": "tw",
+   "yoy": false
+  },
+  "trade_ex_903141#kr": {
+   "file": "trade_ex_903141.json",
+   "key": "kr",
+   "yoy": false
+  },
+  "trade_ex_903141#us": {
+   "file": "trade_ex_903141.json",
+   "key": "us",
+   "yoy": false
+  },
+  "trade_ex_903141": {
+   "file": "trade_ex_903141.json",
+   "key": "world",
+   "yoy": false
+  },
+  "trade_ex_950440#world": {
+   "file": "trade_ex_950440.json",
+   "key": "world",
+   "yoy": false
+  },
+  "trade_ex_950440#qty": {
+   "file": "trade_ex_950440.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "trade_ex_950440#up": {
+   "file": "trade_ex_950440.json",
+   "key": "up",
+   "yoy": false
+  },
+  "trade_ex_950440#us": {
+   "file": "trade_ex_950440.json",
+   "key": "us",
+   "yoy": false
+  },
+  "trade_ex_950440#hk": {
+   "file": "trade_ex_950440.json",
+   "key": "hk",
+   "yoy": false
+  },
+  "trade_ex_950440#cn": {
+   "file": "trade_ex_950440.json",
+   "key": "cn",
+   "yoy": false
+  },
+  "trade_ex_950440#kr": {
+   "file": "trade_ex_950440.json",
+   "key": "kr",
+   "yoy": false
+  },
+  "trade_ex_950440": {
+   "file": "trade_ex_950440.json",
+   "key": "world",
+   "yoy": false
+  },
+  "trade_im_020329#price": {
+   "file": "trade_im_020329.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_020329#value": {
+   "file": "trade_im_020329.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_020329#qty": {
+   "file": "trade_im_020329.json",
+   "key": "qty",
+   "yoy": false
+  },
+  "trade_im_020329": {
+   "file": "trade_im_020329.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_4411_mdf#price": {
+   "file": "trade_im_4411_mdf.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_4411_mdf#value": {
+   "file": "trade_im_4411_mdf.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_4411_mdf": {
+   "file": "trade_im_4411_mdf.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_854232#price": {
+   "file": "trade_im_854232.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_854232#value": {
+   "file": "trade_im_854232.json",
+   "key": "value",
+   "yoy": false
+  },
+  "trade_im_854232": {
+   "file": "trade_im_854232.json",
+   "key": "price",
+   "yoy": false
+  },
+  "trade_im_950450#cnvn": {
+   "file": "trade_im_950450.json",
+   "key": "cnvn",
+   "yoy": false
+  },
+  "trade_im_950450#cnvn_t": {
+   "file": "trade_im_950450.json",
+   "key": "cnvn_t",
+   "yoy": false
+  },
+  "trade_im_950450#cn": {
+   "file": "trade_im_950450.json",
+   "key": "cn",
+   "yoy": false
+  },
+  "trade_im_950450#vn": {
+   "file": "trade_im_950450.json",
+   "key": "vn",
+   "yoy": false
+  },
+  "trade_im_950450": {
+   "file": "trade_im_950450.json",
+   "key": "cnvn",
+   "yoy": false
+  },
+  "tsr_bankrupt_restaurant#restaurant": {
+   "file": "tsr_bankrupt_restaurant.json",
+   "key": "restaurant",
+   "yoy": false
+  },
+  "tsr_bankrupt_restaurant": {
+   "file": "tsr_bankrupt_restaurant.json",
+   "key": "restaurant",
+   "yoy": false
+  },
+  "tw_odm_revenue#quanta": {
+   "file": "tw_odm_revenue.json",
+   "key": "quanta",
+   "yoy": false
+  },
+  "tw_odm_revenue#compal": {
+   "file": "tw_odm_revenue.json",
+   "key": "compal",
+   "yoy": false
+  },
+  "tw_odm_revenue#wiwynn": {
+   "file": "tw_odm_revenue.json",
+   "key": "wiwynn",
+   "yoy": false
+  },
+  "tw_odm_revenue": {
+   "file": "tw_odm_revenue.json",
+   "key": "quanta",
+   "yoy": false
+  },
+  "tw_optical_revenue#ezconn": {
+   "file": "tw_optical_revenue.json",
+   "key": "ezconn",
+   "yoy": false
+  },
+  "tw_optical_revenue#landmark": {
+   "file": "tw_optical_revenue.json",
+   "key": "landmark",
+   "yoy": false
+  },
+  "tw_optical_revenue#luxnet": {
+   "file": "tw_optical_revenue.json",
+   "key": "luxnet",
+   "yoy": false
+  },
+  "tw_optical_revenue": {
+   "file": "tw_optical_revenue.json",
+   "key": "ezconn",
+   "yoy": false
+  },
+  "tw_passive_revenue#yageo": {
+   "file": "tw_passive_revenue.json",
+   "key": "yageo",
+   "yoy": false
+  },
+  "tw_passive_revenue#walsin_tech": {
+   "file": "tw_passive_revenue.json",
+   "key": "walsin_tech",
+   "yoy": false
+  },
+  "tw_passive_revenue#viking": {
+   "file": "tw_passive_revenue.json",
+   "key": "viking",
+   "yoy": false
+  },
+  "tw_passive_revenue#txc": {
+   "file": "tw_passive_revenue.json",
+   "key": "txc",
+   "yoy": false
+  },
+  "tw_passive_revenue": {
+   "file": "tw_passive_revenue.json",
+   "key": "yageo",
+   "yoy": false
+  },
+  "tw_pcb_ccl_revenue#emc": {
+   "file": "tw_pcb_ccl_revenue.json",
+   "key": "emc",
+   "yoy": false
+  },
+  "tw_pcb_ccl_revenue#tuc": {
+   "file": "tw_pcb_ccl_revenue.json",
+   "key": "tuc",
+   "yoy": false
+  },
+  "tw_pcb_ccl_revenue#gold_circuit": {
+   "file": "tw_pcb_ccl_revenue.json",
+   "key": "gold_circuit",
+   "yoy": false
+  },
+  "tw_pcb_ccl_revenue": {
+   "file": "tw_pcb_ccl_revenue.json",
+   "key": "emc",
+   "yoy": false
+  },
+  "tw_silicon_wafer#globalwafers": {
+   "file": "tw_silicon_wafer.json",
+   "key": "globalwafers",
+   "yoy": false
+  },
+  "tw_silicon_wafer#waferworks": {
+   "file": "tw_silicon_wafer.json",
+   "key": "waferworks",
+   "yoy": false
+  },
+  "tw_silicon_wafer": {
+   "file": "tw_silicon_wafer.json",
+   "key": "globalwafers",
+   "yoy": false
+  },
+  "us_census_construction_detail#mfg_chem": {
+   "file": "us_census_construction_detail.json",
+   "key": "mfg_chem",
+   "yoy": false
+  },
+  "us_census_construction_detail#mfg_computer": {
+   "file": "us_census_construction_detail.json",
+   "key": "mfg_computer",
+   "yoy": false
+  },
+  "us_census_construction_detail#highway": {
+   "file": "us_census_construction_detail.json",
+   "key": "highway",
+   "yoy": false
+  },
+  "us_census_construction_detail#sewage": {
+   "file": "us_census_construction_detail.json",
+   "key": "sewage",
+   "yoy": false
+  },
+  "us_census_construction_detail#water": {
+   "file": "us_census_construction_detail.json",
+   "key": "water",
+   "yoy": false
+  },
+  "us_census_construction_detail#sewage_water": {
+   "file": "us_census_construction_detail.json",
+   "key": "sewage_water",
+   "yoy": false
+  },
+  "us_census_construction_detail": {
+   "file": "us_census_construction_detail.json",
+   "key": "mfg_chem",
+   "yoy": false
+  },
+  "us_census_private_construction#nonres": {
+   "file": "us_census_private_construction.json",
+   "key": "nonres",
+   "yoy": false
+  },
+  "us_census_private_construction#datacenter": {
+   "file": "us_census_private_construction.json",
+   "key": "datacenter",
+   "yoy": false
+  },
+  "us_census_private_construction": {
+   "file": "us_census_private_construction.json",
+   "key": "nonres",
+   "yoy": false
+  },
+  "us_im_854470_mx#value": {
+   "file": "us_im_854470_mx.json",
+   "key": "value",
+   "yoy": false
+  },
+  "us_im_854470_mx": {
+   "file": "us_im_854470_mx.json",
+   "key": "value",
+   "yoy": false
+  },
+  "us_im_8703_mx#value": {
+   "file": "us_im_8703_mx.json",
+   "key": "value",
+   "yoy": false
+  },
+  "us_im_8703_mx": {
+   "file": "us_im_8703_mx.json",
+   "key": "value",
+   "yoy": false
+  },
+  "us_ppi_agchem#fert": {
+   "file": "us_ppi_agchem.json",
+   "key": "fert",
+   "yoy": false
+  },
+  "us_ppi_agchem#pest": {
+   "file": "us_ppi_agchem.json",
+   "key": "pest",
+   "yoy": false
+  },
+  "us_ppi_agchem": {
+   "file": "us_ppi_agchem.json",
+   "key": "fert",
+   "yoy": false
+  },
+  "us_retail_auto_parts#sales": {
+   "file": "us_retail_auto_parts.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "us_retail_auto_parts": {
+   "file": "us_retail_auto_parts.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "us_retail_food_services#sales": {
+   "file": "us_retail_food_services.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "us_retail_food_services#yoy": {
+   "file": "us_retail_food_services.json",
+   "key": "yoy",
+   "yoy": false
+  },
+  "us_retail_food_services": {
+   "file": "us_retail_food_services.json",
+   "key": "sales",
+   "yoy": false
+  },
+  "zenkeijikyo_motorcycle#kei": {
+   "file": "zenkeijikyo_motorcycle.json",
+   "key": "kei",
+   "yoy": false
+  },
+  "zenkeijikyo_motorcycle#small": {
+   "file": "zenkeijikyo_motorcycle.json",
+   "key": "small",
+   "yoy": false
+  },
+  "zenkeijikyo_motorcycle": {
+   "file": "zenkeijikyo_motorcycle.json",
+   "key": "kei",
+   "yoy": false
+  }
+ }
+}

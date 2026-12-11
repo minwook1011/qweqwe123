@@ -1,0 +1,32 @@
+# IH 선행지표 = 200억(zxczxc123) 선행지표를 그대로 복사(2026-12-11 사용자: 200억이 먼저 업데이트되고 IH로 복사).
+# 30분마다 200억 docs/lead.* 와 data/jp/lead, 선행지표 회사 주가(data/jp/px)를 받아 바뀐 것만 올린다.
+name: lead-sync
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: lead-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 200억 선행지표 받기
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/minwook1011/zxczxc123.git /tmp/src
+          cd /tmp/src
+          git sparse-checkout set --no-cone '/docs/lead.html' '/docs/lead.js' '/docs/lead.css' '/docs/lead-theme.js' '/docs/gate.js' '/docs/data/jp/lead/' '/docs/data/jp/scr.json' '/docs/data/jp/px/'
+      - name: 복사
+        run: python3 tools/lead_sync.py /tmp/src
+      - name: 올리기
+        run: |
+          git config user.name "ih-lead-sync"
+          git config user.email "ih-lead-sync@users.noreply.github.com"
+          git add -A lead.html lead.js lead.css lead-theme.js gate.js data/jp/lead data/jp/scr.json data/jp/px
+          if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
+          git commit -q -m "data: 선행지표 200억에서 복사 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M') KST"
+          git pull -q --rebase && git push -q
